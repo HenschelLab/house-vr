@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HausYas VR</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #111; font: 14px/1.4 system-ui, sans-serif; color: #eee; }
+  canvas { display: block; }
+  #panel { position: fixed; left: 12px; top: 12px; width: 240px; padding: 12px 14px; border-radius: 10px;
+           background: rgba(20, 20, 22, .78); backdrop-filter: blur(6px); }
+  #panel h1 { font-size: 15px; margin: 0 0 6px; }
+  #status { color: #bbb; margin-bottom: 8px; }
+  #spawns button, #toggles button { display: block; width: 100%; margin: 3px 0; padding: 5px 8px; text-align: left;
+           border: 0; border-radius: 6px; background: #2c2c30; color: #eee; cursor: pointer; font: inherit; }
+  #spawns button:hover, #toggles button:hover { background: #3c3c42; }
+  #toggles { margin-top: 8px; }
+  #help { margin-top: 8px; color: #999; font-size: 12px; }
+  #help b { color: #ccc; font-weight: 600; }
+</style>
+<script type="importmap">
+{ "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="panel">
+  <h1>HausYas</h1>
+  <div id="status">Loading…</div>
+  <div id="spawns"></div>
+  <div id="toggles"><button id="upper">Hide upper floor (U)</button></div>
+  <div id="help">
+    <b>Desktop:</b> drag to look, WASD to walk, click a floor to jump there, 1–9 for places.<br>
+    <b>VR:</b> point and pull the trigger to teleport, thumbstick left/right to turn,
+    A/X shows or hides the upper floor, B/Y goes to the next place.
+  </div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
