@@ -1,325 +1,3928 @@
 {
- "version": 1,
- "generated": "2026-12-04 19:22",
+ "version": 2,
+ "generated": "2026-12-27 00:18",
  "settings": {
   "plants": "low",
-  "lm": 2048,
+  "lm": 1024,
+  "lm_rest": 2048,
   "samples": 256,
+  "lamp_samples": 128,
   "tex": 1024
  },
  "atlases": {
-  "l0_arch": {
-   "file": "lm_l0_arch.webp",
-   "k": 0.0018967788200825453,
-   "L": 10.001408194392809,
-   "size": 2048
+  "shell.ext": {
+   "size": 2048,
+   "components": {
+    "day": {
+     "file": "lm/shell.ext__day.webp",
+     "k": 0.0030845005530864,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/shell.ext__golden.webp",
+     "k": 0.0011928293388336897,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/shell.ext__evening.webp",
+     "k": 8.628370414953679e-05,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/shell.ext__down.webp",
+     "k": 0.0006077507277950644,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/shell.ext__pendant.webp",
+     "k": 5.133852391736582e-05,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/shell.ext__led.webp",
+     "k": 0.00040850843652151525,
+     "L": 10.001408194392809
+    }
+   }
   },
-  "l0_furn": {
-   "file": "lm_l0_furn.webp",
-   "k": 0.0037381474394351244,
-   "L": 10.001408194392809,
-   "size": 2048
+  "shell.kitchen": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/shell.kitchen__day.webp",
+     "k": 0.0002711282577365637,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/shell.kitchen__golden.webp",
+     "k": 0.0004512773302849382,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/shell.kitchen__evening.webp",
+     "k": 7.245889264595462e-06,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/shell.kitchen__down.webp",
+     "k": 0.0014510086039081216,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/shell.kitchen__pendant.webp",
+     "k": 1.6957172192633152e-05,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/shell.kitchen__led.webp",
+     "k": 6.132185035312432e-07,
+     "L": 10.001408194392809
+    }
+   }
   },
-  "l1_arch": {
-   "file": "lm_l1_arch.webp",
-   "k": 0.002454181434586644,
-   "L": 10.001408194392809,
-   "size": 2048
+  "shell.l0": {
+   "size": 2048,
+   "components": {
+    "day": {
+     "file": "lm/shell.l0__day.webp",
+     "k": 0.00015355055802501738,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/shell.l0__golden.webp",
+     "k": 0.0003112127014901489,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/shell.l0__evening.webp",
+     "k": 3.863757228828035e-06,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/shell.l0__down.webp",
+     "k": 0.001038328162394464,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/shell.l0__pendant.webp",
+     "k": 0.00017593734082765877,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/shell.l0__led.webp",
+     "k": 5.912477718084119e-05,
+     "L": 10.001408194392809
+    }
+   }
   },
-  "l1_furn": {
-   "file": "lm_l1_furn.webp",
-   "k": 0.0019450424006208777,
-   "L": 10.001408194392809,
-   "size": 2048
+  "shell.living@current": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/shell.living@current__day.webp",
+     "k": 5.9485522797331214e-05,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/shell.living@current__golden.webp",
+     "k": 9.394298831466585e-05,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/shell.living@current__evening.webp",
+     "k": 1.0406847650301643e-06,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/shell.living@current__down.webp",
+     "k": 0.0017757534515112638,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/shell.living@current__pendant.webp",
+     "k": 0.0019189665326848626,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/shell.living@current__led.webp",
+     "k": 6.203973316587508e-05,
+     "L": 10.001408194392809
+    }
+   }
   },
-  "site": {
-   "file": "lm_site.webp",
-   "k": 0.002042998792603612,
-   "L": 10.001408194392809,
-   "size": 2048
+  "shell.tv": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/shell.tv__day.webp",
+     "k": 0.00024410484184045345,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/shell.tv__golden.webp",
+     "k": 0.00046760792611166835,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/shell.tv__evening.webp",
+     "k": 6.689087058475707e-06,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/shell.tv__down.webp",
+     "k": 0.0008854866027832031,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/shell.tv__pendant.webp",
+     "k": 0.000457343936432153,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/shell.tv__led.webp",
+     "k": 9.446547483094037e-05,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "shell.bed2": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/shell.bed2__day.webp",
+     "k": 0.00014446908608078957,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/shell.bed2__golden.webp",
+     "k": 0.0008359697530977428,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/shell.bed2__evening.webp",
+     "k": 4.585886472341372e-06,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/shell.bed2__down.webp",
+     "k": 0.0008288770914077759,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/shell.bed2__pendant.webp",
+     "k": 0.0004792089166585356,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/shell.bed2__led.webp",
+     "k": 0.000350764486938715,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "shell.bed3": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/shell.bed3__day.webp",
+     "k": 0.002315606689080596,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/shell.bed3__golden.webp",
+     "k": 0.0009614567388780415,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/shell.bed3__evening.webp",
+     "k": 6.196979666128755e-05,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/shell.bed3__down.webp",
+     "k": 0.0022465556394308805,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/shell.bed3__pendant.webp",
+     "k": 0.0005306060775183141,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/shell.bed3__led.webp",
+     "k": 0.0003144457587040961,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "shell.master": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/shell.master__day.webp",
+     "k": 0.00014012477186042815,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/shell.master__golden.webp",
+     "k": 0.0005900849355384707,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/shell.master__evening.webp",
+     "k": 4.283935140847461e-06,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/shell.master__down.webp",
+     "k": 0.000950573303271085,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/shell.master__pendant.webp",
+     "k": 0.0004558973596431315,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/shell.master__led.webp",
+     "k": 0.0009211208089254797,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "shell.nook": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/shell.nook__day.webp",
+     "k": 3.3167318633786635e-06,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/shell.nook__golden.webp",
+     "k": 0.00017644574108999223,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/shell.nook__evening.webp",
+     "k": 1.2608559529780905e-07,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/shell.nook__down.webp",
+     "k": 0.0014431556919589639,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/shell.nook__pendant.webp",
+     "k": 0.0006679411162622273,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/shell.nook__led.webp",
+     "k": 0.0002900087274610996,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "furn.living__current": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/furn.living__current__day.webp",
+     "k": 0.00010646778537193313,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/furn.living__current__golden.webp",
+     "k": 5.8114110288443044e-05,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/furn.living__current__evening.webp",
+     "k": 3.544199387306435e-07,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/furn.living__current__down.webp",
+     "k": 0.0013670972548425198,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/furn.living__current__pendant.webp",
+     "k": 0.002686969703063369,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/furn.living__current__led.webp",
+     "k": 1.2405483573729725e-07,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "furn.tv__current": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/furn.tv__current__day.webp",
+     "k": 6.327450137177948e-07,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/furn.tv__current__golden.webp",
+     "k": 0.00031747459433972836,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/furn.tv__current__evening.webp",
+     "k": 4.245918461265319e-08,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/furn.tv__current__down.webp",
+     "k": 0.0009992230916395783,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/furn.tv__current__pendant.webp",
+     "k": 0.00015708152204751968,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/furn.tv__current__led.webp",
+     "k": 1.1638767318800092e-06,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "furn.kitchen__current": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/furn.kitchen__current__day.webp",
+     "k": 9.500750820734538e-06,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/furn.kitchen__current__golden.webp",
+     "k": 0.00015055725816637278,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/furn.kitchen__current__evening.webp",
+     "k": 2.76928943776511e-07,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/furn.kitchen__current__down.webp",
+     "k": 0.0012516208225861192,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/furn.kitchen__current__pendant.webp",
+     "k": 2.4007529646041803e-05,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/furn.kitchen__current__led.webp",
+     "k": 4.4406277766029234e-07,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "furn.out": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/furn.out__day.webp",
+     "k": 0.0017617623088881373,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/furn.out__golden.webp",
+     "k": 0.0008827486890368164,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/furn.out__evening.webp",
+     "k": 5.0787133659468964e-05,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/furn.out__down.webp",
+     "k": 0.0006876918487250805,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/furn.out__pendant.webp",
+     "k": 3.3364834962412715e-05,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/furn.out__led.webp",
+     "k": 1.092546426662011e-05,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "fix.l0": {
+   "size": 512,
+   "components": {
+    "day": {
+     "file": "lm/fix.l0__day.webp",
+     "k": 1.6431126823590603e-06,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/fix.l0__golden.webp",
+     "k": 1.6708270777598955e-05,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/fix.l0__evening.webp",
+     "k": 7.096983978271965e-08,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/fix.l0__down.webp",
+     "k": 0.0023048738949000835,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/fix.l0__pendant.webp",
+     "k": 0.0009722344693727791,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/fix.l0__led.webp",
+     "k": 3.617803088218352e-07,
+     "L": 10.001408194392809
+    }
+   }
   },
   "ground": {
-   "file": "lm_ground.webp",
-   "k": 0.0017054328927770257,
-   "L": 10.001408194392809,
-   "size": 1024
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/ground__day.webp",
+     "k": 0.0029358305037021637,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/ground__golden.webp",
+     "k": 0.0010805247584357858,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/ground__evening.webp",
+     "k": 8.398740465054289e-05,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/ground__down.webp",
+     "k": 3.017080643985537e-06,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/ground__pendant.webp",
+     "k": 1.396497406602748e-08,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/ground__led.webp",
+     "k": 1.1189960069657445e-08,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "site": {
+   "size": 2048,
+   "components": {
+    "day": {
+     "file": "lm/site__day.webp",
+     "k": 0.002406477928161621,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/site__golden.webp",
+     "k": 0.0010399321326985955,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/site__evening.webp",
+     "k": 6.797475361963734e-05,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/site__down.webp",
+     "k": 0.00012795171642210335,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/site__pendant.webp",
+     "k": 7.0648188739141915e-06,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/site__led.webp",
+     "k": 4.544349849311402e-06,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "shell.l1": {
+   "size": 2048,
+   "components": {
+    "day": {
+     "file": "lm/shell.l1__day.webp",
+     "k": 0.0008828773279674351,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/shell.l1__golden.webp",
+     "k": 0.0008178370189853013,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/shell.l1__evening.webp",
+     "k": 2.3200796931632794e-05,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/shell.l1__down.webp",
+     "k": 0.0019987497944384813,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/shell.l1__pendant.webp",
+     "k": 0.00025301799178123474,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/shell.l1__led.webp",
+     "k": 0.0015038350829854608,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "furn.l1": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/furn.l1__day.webp",
+     "k": 0.00030509705538861454,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/furn.l1__golden.webp",
+     "k": 0.0006430540815927088,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/furn.l1__evening.webp",
+     "k": 1.861956206994364e-06,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/furn.l1__down.webp",
+     "k": 0.001724359579384327,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/furn.l1__pendant.webp",
+     "k": 1.7501517504570074e-05,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/furn.l1__led.webp",
+     "k": 0.0012732823379337788,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "furn.master__current": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/furn.master__current__day.webp",
+     "k": 1.02115300251171e-05,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/furn.master__current__golden.webp",
+     "k": 0.00017439364455640316,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/furn.master__current__evening.webp",
+     "k": 3.681485623019398e-07,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/furn.master__current__down.webp",
+     "k": 0.0007398017914965749,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/furn.master__current__pendant.webp",
+     "k": 0.00028603337705135345,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/furn.master__current__led.webp",
+     "k": 2.873169069061987e-05,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "furn.nook__current": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/furn.nook__current__day.webp",
+     "k": 3.6483274925558362e-06,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/furn.nook__current__golden.webp",
+     "k": 0.0004067961417604238,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/furn.nook__current__evening.webp",
+     "k": 1.1606221761439883e-07,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/furn.nook__current__down.webp",
+     "k": 0.0006107688532210886,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/furn.nook__current__pendant.webp",
+     "k": 0.0010387616930529475,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/furn.nook__current__led.webp",
+     "k": 0.00044040995999239385,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "furn.bed2__current": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/furn.bed2__current__day.webp",
+     "k": 1.8717646526056342e-06,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/furn.bed2__current__golden.webp",
+     "k": 0.004466319922357798,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/furn.bed2__current__evening.webp",
+     "k": 1.1974817937243643e-07,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/furn.bed2__current__down.webp",
+     "k": 0.0006482256576418877,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/furn.bed2__current__pendant.webp",
+     "k": 0.000288104813080281,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/furn.bed2__current__led.webp",
+     "k": 1.3445580862025963e-06,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "furn.bed3__current": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/furn.bed3__current__day.webp",
+     "k": 4.486118268687278e-05,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/furn.bed3__current__golden.webp",
+     "k": 0.0032325617503374815,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/furn.bed3__current__evening.webp",
+     "k": 8.751696327635727e-07,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/furn.bed3__current__down.webp",
+     "k": 0.0009222833323292434,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/furn.bed3__current__pendant.webp",
+     "k": 0.0003230407601222396,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/furn.bed3__current__led.webp",
+     "k": 1.1826776926682214e-06,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "fix.l1": {
+   "size": 512,
+   "components": {
+    "day": {
+     "file": "lm/fix.l1__day.webp",
+     "k": 4.861911656917073e-05,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/fix.l1__golden.webp",
+     "k": 0.0007755410042591393,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/fix.l1__evening.webp",
+     "k": 1.2805688811567961e-06,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/fix.l1__down.webp",
+     "k": 0.0010238962713629007,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/fix.l1__pendant.webp",
+     "k": 0.0020868745632469654,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/fix.l1__led.webp",
+     "k": 0.011670487001538277,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "shell.living@B": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/shell.living@B__day.webp",
+     "k": 7.25001300452277e-05,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/shell.living@B__golden.webp",
+     "k": 9.3871756689623e-05,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/shell.living@B__evening.webp",
+     "k": 1.0556821052887244e-06,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/shell.living@B__down.webp",
+     "k": 0.0017722062766551971,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/shell.living@B__pendant.webp",
+     "k": 0.001814355025999248,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/shell.living@B__led.webp",
+     "k": 6.203973316587508e-05,
+     "L": 10.001408194392809
+    }
+   }
+  },
+  "furn.living__B": {
+   "size": 1024,
+   "components": {
+    "day": {
+     "file": "lm/furn.living__B__day.webp",
+     "k": 0.00012469598732423037,
+     "L": 10.001408194392809
+    },
+    "golden": {
+     "file": "lm/furn.living__B__golden.webp",
+     "k": 5.5331765906885266e-05,
+     "L": 10.001408194392809
+    },
+    "evening": {
+     "file": "lm/furn.living__B__evening.webp",
+     "k": 3.830069204013853e-07,
+     "L": 10.001408194392809
+    },
+    "down": {
+     "file": "lm/furn.living__B__down.webp",
+     "k": 0.0013761025620624423,
+     "L": 10.001408194392809
+    },
+    "pendant": {
+     "file": "lm/furn.living__B__pendant.webp",
+     "k": 0.002803276991471648,
+     "L": 10.001408194392809
+    },
+    "led": {
+     "file": "lm/furn.living__B__led.webp",
+     "k": 8.201474344105009e-08,
+     "L": 10.001408194392809
+    }
+   }
   }
  },
+ "shell_by_option": [
+  "living"
+ ],
  "objects": {
-  "HausYas_Walls": "l0_arch",
-  "HY_Frames": "l0_arch",
-  "HY_Door_DOOR_TOILET": "l0_arch",
-  "HY_Handle_DOOR_TOILET": "l0_arch",
-  "HY_Door_DOOR_WALKWAY": "l0_arch",
-  "HY_Handle_DOOR_WALKWAY": "l0_arch",
-  "HY_Door_DOOR_MAIN": "l0_arch",
-  "HY_Handle_DOOR_MAIN": "l0_arch",
-  "HY_Floor_Interior": "l0_arch",
-  "HY_Terrace": "l0_arch",
-  "HY_Terrace_Slats": "l0_arch",
-  "HY_Ceiling": "l0_arch",
-  "HY_Skirting": "l0_arch",
-  "HY_W6_Frame": "l0_arch",
-  "HY_Terrace_Roof": "l0_arch",
-  "HY_Terrace_Pergola": "l0_arch",
-  "HY_Stair_Mass": "l0_arch",
-  "HY_Stair_Treads": "l0_arch",
-  "HY_Stair_Rail": "l0_arch",
-  "HYF_Sofa_Living_W": "l0_furn",
-  "HYF_Sofa_Living_N": "l0_furn",
-  "HYF_Armchair_1": "l0_furn",
-  "HYF_Armchair_2": "l0_furn",
-  "HYF_Rug_Living": "l0_furn",
-  "HYF_Dining_Table": "l0_furn",
-  "HYF_Sofa_TV": "l0_furn",
-  "HYF_Armchair_TV": "l0_furn",
-  "HYF_Rug_TV": "l0_furn",
-  "HYF_Kitchen_West_Cab": "l0_furn",
-  "HYF_Kitchen_West_Top": "l0_furn",
-  "HYF_Kitchen_East_Cab": "l0_furn",
-  "HYF_Kitchen_East_Top": "l0_furn",
-  "HYF_Island_Cab": "l0_furn",
-  "HYF_Island_Top": "l0_furn",
-  "HYF_Sink": "l0_furn",
-  "HYF_Stool_0": "l0_furn",
-  "HYF_StoolSeat_0": "l0_furn",
-  "HYF_Stool_1": "l0_furn",
-  "HYF_StoolSeat_1": "l0_furn",
-  "HYF_Stool_2": "l0_furn",
-  "HYF_StoolSeat_2": "l0_furn",
-  "HYF_Sofa_Terrace": "l0_furn",
-  "HYF_Chair_Terrace": "l0_furn",
-  "HYF_Table_Terrace": "l0_furn",
-  "HY_Painting_Apiano": "l0_furn",
-  "HYF_Planter_0": "l0_furn",
-  "HYF_Planter_0_Soil": "l0_furn",
-  "HYF_Planter_1": "l0_furn",
-  "HYF_Planter_1_Soil": "l0_furn",
-  "HYI_CoffeeTable__coffee_table_round_01": "l0_furn",
-  "HYI_Chair_W0__dining_chair_02": "l0_furn",
-  "HYI_Chair_E0__dining_chair_02": "l0_furn",
-  "HYI_Chair_W1__dining_chair_02": "l0_furn",
-  "HYI_Chair_E1__dining_chair_02": "l0_furn",
-  "HYI_Chair_W2__dining_chair_02": "l0_furn",
-  "HYI_Chair_E2__dining_chair_02": "l0_furn",
-  "HYL_Pendant_0": "l0_furn",
-  "HYL_Pendant_1": "l0_furn",
-  "HY_L1_Walls": "l1_arch",
-  "HY_L1_Floor": "l1_arch",
-  "HY_L1_Roof": "l1_arch",
-  "HY_L1_Parapet": "l1_arch",
-  "HY_L1_Window_Slats": "l1_arch",
-  "HY_L1_Frames": "l1_arch",
-  "HY_L1_Balcony_Slab": "l1_arch",
-  "HY_L1_Balcony_Canopy": "l1_arch",
-  "HY_L1_Balcony_Tiles": "l1_arch",
-  "HY_L1_Balcony_Rail": "l1_arch",
-  "UF_MBath_Shower_Tray": "l1_furn",
-  "UF_MBath_Shower_Head": "l1_furn",
-  "UF_MBath_Shower_Arm": "l1_furn",
-  "UF_MBath_WC": "l1_furn",
-  "UF_MBath_WC_Seat": "l1_furn",
-  "UF_MBath_WC_Cistern": "l1_furn",
-  "UF_MBath_Vanity": "l1_furn",
-  "UF_MBath_Vanity_Basin0": "l1_furn",
-  "UF_MBath_Vanity_Tap0": "l1_furn",
-  "UF_MBath_Tub": "l1_furn",
-  "UF_MBath_Mat": "l1_furn",
-  "UF_Closet_W1": "l1_furn",
-  "UF_Closet_W1_Gaps": "l1_furn",
-  "UF_Closet_W2": "l1_furn",
-  "UF_Closet_W2_Gaps": "l1_furn",
-  "UF_Closet_N": "l1_furn",
-  "UF_Closet_N_Gaps": "l1_furn",
-  "UF_Closet_E": "l1_furn",
-  "UF_Closet_E_Gaps": "l1_furn",
-  "UF_Master_Rug": "l1_furn",
-  "UF_Master_Bed": "l1_furn",
-  "UF_Master_Night_N": "l1_furn",
-  "UF_Master_Night_S": "l1_furn",
-  "UF_Master_Console": "l1_furn",
-  "UF_Master_Chair": "l1_furn",
-  "UF_Nook_Rug": "l1_furn",
-  "UF_Nook_Sofa": "l1_furn",
-  "UF_Nook_Table1": "l1_furn",
-  "UF_Nook_Table2": "l1_furn",
-  "UF_Hall_Sideboard": "l1_furn",
-  "UF_Bed2_Rug": "l1_furn",
-  "UF_Bed2_Bed": "l1_furn",
-  "UF_Bed2_Night_W": "l1_furn",
-  "UF_Bed2_Night_E": "l1_furn",
-  "UF_Bed2_Wardrobe": "l1_furn",
-  "UF_Bed2_Wardrobe_Gaps": "l1_furn",
-  "UF_Bed2_Desk": "l1_furn",
-  "UF_Bed2_Chair": "l1_furn",
-  "UF_Bath2_Shower_Tray": "l1_furn",
-  "UF_Bath2_Shower_Head": "l1_furn",
-  "UF_Bath2_Shower_Arm": "l1_furn",
-  "UF_Bath2_WC": "l1_furn",
-  "UF_Bath2_WC_Seat": "l1_furn",
-  "UF_Bath2_WC_Cistern": "l1_furn",
-  "UF_Bath2_Vanity": "l1_furn",
-  "UF_Bath2_Vanity_Basin0": "l1_furn",
-  "UF_Bath2_Vanity_Tap0": "l1_furn",
-  "UF_Bath3_Shower_Tray": "l1_furn",
-  "UF_Bath3_Shower_Head": "l1_furn",
-  "UF_Bath3_Shower_Arm": "l1_furn",
-  "UF_Bath3_WC": "l1_furn",
-  "UF_Bath3_WC_Seat": "l1_furn",
-  "UF_Bath3_WC_Cistern": "l1_furn",
-  "UF_Bath3_Vanity": "l1_furn",
-  "UF_Bath3_Vanity_Basin0": "l1_furn",
-  "UF_Bath3_Vanity_Tap0": "l1_furn",
-  "UF_Bed3_Rug": "l1_furn",
-  "UF_Bed3_Bed": "l1_furn",
-  "UF_Bed3_Night_W": "l1_furn",
-  "UF_Bed3_Night_E": "l1_furn",
-  "UF_Bed3_Dresser": "l1_furn",
-  "UF_Bed3_Desk": "l1_furn",
-  "UF_Bed3_Stool": "l1_furn",
-  "UF_Bed3_Wardrobe": "l1_furn",
-  "UF_Bed3_Wardrobe_Gaps": "l1_furn",
-  "UF_B1_Chair1": "l1_furn",
-  "UF_B1_Chair2": "l1_furn",
-  "UF_B1_Table": "l1_furn",
-  "UF_B2_Table": "l1_furn",
-  "UF_B2_Chair": "l1_furn",
-  "UF_Globe_Cable_0": "l1_furn",
-  "UF_Globe_Rose_0": "l1_furn",
-  "UF_Globe_Cable_1": "l1_furn",
-  "UF_Globe_Rose_1": "l1_furn",
-  "UF_Globe_Cable_2": "l1_furn",
-  "UF_Globe_Rose_2": "l1_furn",
-  "UF_Globe_Cable_3": "l1_furn",
-  "UF_Globe_Rose_3": "l1_furn",
-  "UF_Globe_Cable_4": "l1_furn",
-  "UF_Globe_Rose_4": "l1_furn",
-  "UF_Globe_Cable_5": "l1_furn",
-  "UF_Globe_Rose_5": "l1_furn",
-  "UF_Nook_Pendant": "l1_furn",
-  "UF_Nook_Pendant_Cable": "l1_furn",
-  "HY_Garden": "site",
-  "HY_Gravel": "site",
-  "HY_Sleepers": "site",
-  "HY_Boundary": "site",
-  "HY_Ground": "ground"
+  "HausYas_Walls@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HausYas_Walls@kitchen": {
+   "atlas": "shell.kitchen",
+   "room": "kitchen",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HausYas_Walls@l0": {
+   "atlas": "shell.l0",
+   "room": "maid",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HausYas_Walls@living": {
+   "atlas": "shell.living",
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HausYas_Walls@tv": {
+   "atlas": "shell.tv",
+   "room": "tv",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_W7_glass": {
+   "atlas": null,
+   "room": null,
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_W4_glass": {
+   "atlas": null,
+   "room": null,
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_W5_glass": {
+   "atlas": null,
+   "room": null,
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_W6_glass": {
+   "atlas": null,
+   "room": null,
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_W8_glass": {
+   "atlas": null,
+   "room": null,
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_W9_glass": {
+   "atlas": null,
+   "room": null,
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Frames@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Frames@l0": {
+   "atlas": "shell.l0",
+   "room": "entrance",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Frames@tv": {
+   "atlas": "shell.tv",
+   "room": "tv",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Door_DOOR_TOILET@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Door_DOOR_TOILET@l0": {
+   "atlas": "shell.l0",
+   "room": "toilet",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Door_DOOR_TOILET@tv": {
+   "atlas": "shell.tv",
+   "room": "tv",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Handle_DOOR_TOILET@l0": {
+   "atlas": "shell.l0",
+   "room": "toilet",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Door_DOOR_WALKWAY@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Door_DOOR_WALKWAY@l0": {
+   "atlas": "shell.l0",
+   "room": "lobby",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Handle_DOOR_WALKWAY@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Handle_DOOR_WALKWAY@l0": {
+   "atlas": "shell.l0",
+   "room": "lobby",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Door_DOOR_MAIN@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Door_DOOR_MAIN@l0": {
+   "atlas": "shell.l0",
+   "room": "entrance",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Handle_DOOR_MAIN@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Floor_Interior@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Floor_Interior@kitchen": {
+   "atlas": "shell.kitchen",
+   "room": "kitchen",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Floor_Interior@l0": {
+   "atlas": "shell.l0",
+   "room": "maid",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Floor_Interior@living": {
+   "atlas": "shell.living",
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Floor_Interior@tv": {
+   "atlas": "shell.tv",
+   "room": "tv",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Terrace@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Terrace_Slats@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Terrace_Slats@living": {
+   "atlas": "shell.living",
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Ceiling@bed2": {
+   "atlas": "shell.bed2",
+   "room": "bed2",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Ceiling@bed3": {
+   "atlas": "shell.bed3",
+   "room": "bed3",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Ceiling@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Ceiling@kitchen": {
+   "atlas": "shell.kitchen",
+   "room": "kitchen",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Ceiling@l0": {
+   "atlas": "shell.l0",
+   "room": "laundry",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Ceiling@living": {
+   "atlas": "shell.living",
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Ceiling@master": {
+   "atlas": "shell.master",
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Ceiling@tv": {
+   "atlas": "shell.tv",
+   "room": "tv",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Skirting@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Skirting@kitchen": {
+   "atlas": "shell.kitchen",
+   "room": "kitchen",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Skirting@l0": {
+   "atlas": "shell.l0",
+   "room": "maid",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Skirting@living": {
+   "atlas": "shell.living",
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Skirting@tv": {
+   "atlas": "shell.tv",
+   "room": "tv",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_W6_Frame@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_W6_Frame@living": {
+   "atlas": "shell.living",
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Terrace_Roof@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Terrace_Roof@l0": {
+   "atlas": "shell.l0",
+   "room": "entrance",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Terrace_Roof@living": {
+   "atlas": "shell.living",
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Terrace_Pergola@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Stair_Mass@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Stair_Mass@l0": {
+   "atlas": "shell.l0",
+   "room": "stairs",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Stair_Mass@living": {
+   "atlas": "shell.living",
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Stair_Mass@tv": {
+   "atlas": "shell.tv",
+   "room": "tv",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Stair_Treads@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Stair_Treads@l0": {
+   "atlas": "shell.l0",
+   "room": "stairs",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Stair_Treads@living": {
+   "atlas": "shell.living",
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Stair_Treads@nook": {
+   "atlas": "shell.nook",
+   "room": "nook",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Stair_Treads@tv": {
+   "atlas": "shell.tv",
+   "room": "tv",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Stair_Glass": {
+   "atlas": null,
+   "room": null,
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Stair_Rail@master": {
+   "atlas": "shell.master",
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Stair_Rail@nook": {
+   "atlas": "shell.nook",
+   "room": "nook",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Sofa_Living_W": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Sofa_Living_N": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Armchair_1": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Armchair_2": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Rug_Living": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Dining_Table": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Sofa_TV": {
+   "atlas": "furn.tv__current",
+   "room": "tv",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Armchair_TV": {
+   "atlas": "furn.tv__current",
+   "room": "tv",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Rug_TV": {
+   "atlas": "furn.tv__current",
+   "room": "tv",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Kitchen_West_Cab": {
+   "atlas": "furn.kitchen__current",
+   "room": "kitchen",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Kitchen_West_Top": {
+   "atlas": "furn.kitchen__current",
+   "room": "kitchen",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Kitchen_East_Cab": {
+   "atlas": "furn.kitchen__current",
+   "room": "kitchen",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Kitchen_East_Top": {
+   "atlas": "furn.kitchen__current",
+   "room": "kitchen",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Island_Cab": {
+   "atlas": "furn.kitchen__current",
+   "room": "kitchen",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Island_Top": {
+   "atlas": "furn.kitchen__current",
+   "room": "kitchen",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Sink": {
+   "atlas": "furn.kitchen__current",
+   "room": "kitchen",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Stool_0": {
+   "atlas": "furn.kitchen__current",
+   "room": "kitchen",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_StoolSeat_0": {
+   "atlas": "furn.kitchen__current",
+   "room": "kitchen",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Stool_1": {
+   "atlas": "furn.kitchen__current",
+   "room": "kitchen",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_StoolSeat_1": {
+   "atlas": "furn.kitchen__current",
+   "room": "kitchen",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Stool_2": {
+   "atlas": "furn.kitchen__current",
+   "room": "kitchen",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_StoolSeat_2": {
+   "atlas": "furn.kitchen__current",
+   "room": "kitchen",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Sofa_Terrace": {
+   "atlas": "furn.out",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Chair_Terrace": {
+   "atlas": "furn.out",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Table_Terrace": {
+   "atlas": "furn.out",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Curtain_L": {
+   "atlas": null,
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Curtain_R": {
+   "atlas": null,
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HY_Painting_Apiano": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Planter_0": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Planter_0_Soil": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_MoneyTree_0_0": {
+   "atlas": null,
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_MoneyTree_0_1": {
+   "atlas": null,
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Planter_1": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Planter_1_Soil": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_MoneyTree_1_0": {
+   "atlas": null,
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_MoneyTree_1_1": {
+   "atlas": null,
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Lobby_Plant_1__potted_plant_02_pot": {
+   "atlas": null,
+   "room": "entrance",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Lobby_Plant_1__potted_plant_02_leaves": {
+   "atlas": null,
+   "room": "entrance",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Lobby_Plant_1__potted_plant_02_dirt": {
+   "atlas": null,
+   "room": "entrance",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Lobby_Plant_2__potted_plant_02_pot": {
+   "atlas": null,
+   "room": "entrance",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Lobby_Plant_2__potted_plant_02_leaves": {
+   "atlas": null,
+   "room": "entrance",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Lobby_Plant_2__potted_plant_02_dirt": {
+   "atlas": null,
+   "room": "entrance",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Kitchen_Plant__potted_plant_02_pot": {
+   "atlas": null,
+   "room": "kitchen",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Kitchen_Plant__potted_plant_02_leaves": {
+   "atlas": null,
+   "room": "kitchen",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Kitchen_Plant__potted_plant_02_dirt": {
+   "atlas": null,
+   "room": "kitchen",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYI_CoffeeTable__coffee_table_round_01": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Chair_W0__dining_chair_02": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Chair_E0__dining_chair_02": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Chair_W1__dining_chair_02": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Chair_E1__dining_chair_02": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Chair_W2__dining_chair_02": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Chair_E2__dining_chair_02": {
+   "atlas": "furn.living__current",
+   "room": "living",
+   "option": "current",
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_0": {
+   "atlas": null,
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_1": {
+   "atlas": null,
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_2": {
+   "atlas": null,
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_3": {
+   "atlas": null,
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_4": {
+   "atlas": null,
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_5": {
+   "atlas": null,
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_6": {
+   "atlas": null,
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_7": {
+   "atlas": null,
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_8": {
+   "atlas": null,
+   "room": "entrance",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_9": {
+   "atlas": null,
+   "room": "entrance",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_10": {
+   "atlas": null,
+   "room": "tv",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_11": {
+   "atlas": null,
+   "room": "tv",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_12": {
+   "atlas": null,
+   "room": "tv",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_13": {
+   "atlas": null,
+   "room": "tv",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_14": {
+   "atlas": null,
+   "room": "kitchen",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_15": {
+   "atlas": null,
+   "room": "kitchen",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_16": {
+   "atlas": null,
+   "room": "kitchen",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_17": {
+   "atlas": null,
+   "room": "kitchen",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Trim_18": {
+   "atlas": null,
+   "room": "kitchen",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Pendant_0": {
+   "atlas": "fix.l0",
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HYL_Pendant_1": {
+   "atlas": "fix.l0",
+   "room": "living",
+   "option": null,
+   "floor": "FLOOR_L0"
+  },
+  "HY_Ground": {
+   "atlas": "ground",
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HY_Garden": {
+   "atlas": "site",
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HY_Gravel": {
+   "atlas": "site",
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HY_Sleepers": {
+   "atlas": "site",
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HY_Boundary": {
+   "atlas": "site",
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_00": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_01": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_02": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_03": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_04": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_05": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_06": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_07": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_08": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_09": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_11": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_12": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_13": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_20": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_21": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_22": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_23": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_24": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYG_Bush_25": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYI_Palm_L__potted_plant_01_stem": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYI_Palm_L__potted_plant_01_pebbles": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYI_Palm_L__potted_plant_01_pot": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYI_Palm_L__potted_plant_01_leaves": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYI_Palm_R__potted_plant_01_stem": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYI_Palm_R__potted_plant_01_pebbles": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYI_Palm_R__potted_plant_01_pot": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HYI_Palm_R__potted_plant_01_leaves": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "SITE"
+  },
+  "HY_L1_Walls@bed2": {
+   "atlas": "shell.bed2",
+   "room": "bed2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Walls@bed3": {
+   "atlas": "shell.bed3",
+   "room": "bed3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Walls@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Walls@l1": {
+   "atlas": "shell.l1",
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Walls@master": {
+   "atlas": "shell.master",
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Walls@nook": {
+   "atlas": "shell.nook",
+   "room": "nook",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Floor@bed2": {
+   "atlas": "shell.bed2",
+   "room": "bed2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Floor@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Floor@l1": {
+   "atlas": "shell.l1",
+   "room": "bath2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Floor@master": {
+   "atlas": "shell.master",
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Floor@nook": {
+   "atlas": "shell.nook",
+   "room": "nook",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Roof@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Roof@l1": {
+   "atlas": "shell.l1",
+   "room": "bath2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Roof@master": {
+   "atlas": "shell.master",
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Parapet@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Window_Slats@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Window_Slats@l1": {
+   "atlas": "shell.l1",
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Frames@bed2": {
+   "atlas": "shell.bed2",
+   "room": "bed2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Frames@bed3": {
+   "atlas": "shell.bed3",
+   "room": "bed3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Frames@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Frames@l1": {
+   "atlas": "shell.l1",
+   "room": "closet",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Frames@master": {
+   "atlas": "shell.master",
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Glass": {
+   "atlas": null,
+   "room": null,
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Balcony_Slab@bed3": {
+   "atlas": "shell.bed3",
+   "room": "bed3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Balcony_Slab@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Balcony_Canopy@bed2": {
+   "atlas": "shell.bed2",
+   "room": "bed2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Balcony_Canopy@bed3": {
+   "atlas": "shell.bed3",
+   "room": "bed3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Balcony_Canopy@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Balcony_Canopy@master": {
+   "atlas": "shell.master",
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Balcony_Tiles@bed2": {
+   "atlas": "shell.bed2",
+   "room": "bed2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Balcony_Tiles@bed3": {
+   "atlas": "shell.bed3",
+   "room": "bed3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Balcony_Tiles@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Balcony_Tiles@master": {
+   "atlas": "shell.master",
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Balcony_Glass": {
+   "atlas": null,
+   "room": null,
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Balcony_Rail@bed2": {
+   "atlas": "shell.bed2",
+   "room": "bed2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Balcony_Rail@bed3": {
+   "atlas": "shell.bed3",
+   "room": "bed3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Balcony_Rail@ext": {
+   "atlas": "shell.ext",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_L1_Balcony_Rail@master": {
+   "atlas": "shell.master",
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_MBath_Shower_Tray": {
+   "atlas": "furn.l1",
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_MBath_Shower_Screen": {
+   "atlas": null,
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_MBath_Shower_Head": {
+   "atlas": "furn.l1",
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_MBath_Shower_Arm": {
+   "atlas": "furn.l1",
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_MBath_WC": {
+   "atlas": "furn.l1",
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_MBath_WC_Seat": {
+   "atlas": "furn.l1",
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_MBath_WC_Cistern": {
+   "atlas": "furn.l1",
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_MBath_Vanity": {
+   "atlas": "furn.l1",
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_MBath_Vanity_Basin0": {
+   "atlas": "furn.l1",
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_MBath_Vanity_Tap0": {
+   "atlas": "furn.l1",
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_MBath_Vanity_Mirror": {
+   "atlas": null,
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_MBath_Tub": {
+   "atlas": "furn.l1",
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_MBath_Mat": {
+   "atlas": "furn.l1",
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Closet_W1": {
+   "atlas": "furn.l1",
+   "room": "closet",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Closet_W1_Gaps": {
+   "atlas": "furn.l1",
+   "room": "closet",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Closet_W2": {
+   "atlas": "furn.l1",
+   "room": "closet",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Closet_W2_Gaps": {
+   "atlas": "furn.l1",
+   "room": "closet",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Closet_N": {
+   "atlas": "furn.l1",
+   "room": "closet",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Closet_N_Gaps": {
+   "atlas": "furn.l1",
+   "room": "closet",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Closet_E": {
+   "atlas": "furn.l1",
+   "room": "closet",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Closet_E_Gaps": {
+   "atlas": "furn.l1",
+   "room": "closet",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Master_Rug": {
+   "atlas": "furn.master__current",
+   "room": "master",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Master_Bed": {
+   "atlas": "furn.master__current",
+   "room": "master",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Master_Night_N": {
+   "atlas": "furn.master__current",
+   "room": "master",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Master_Night_S": {
+   "atlas": "furn.master__current",
+   "room": "master",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Master_Console": {
+   "atlas": "furn.master__current",
+   "room": "master",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Master_Chair": {
+   "atlas": "furn.master__current",
+   "room": "master",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Nook_Rug": {
+   "atlas": "furn.nook__current",
+   "room": "nook",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Nook_Sofa": {
+   "atlas": "furn.nook__current",
+   "room": "nook",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Nook_Table1": {
+   "atlas": "furn.nook__current",
+   "room": "nook",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Nook_Table2": {
+   "atlas": "furn.nook__current",
+   "room": "nook",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Hall_Sideboard": {
+   "atlas": "furn.nook__current",
+   "room": "nook",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed2_Rug": {
+   "atlas": "furn.bed2__current",
+   "room": "bed2",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed2_Bed": {
+   "atlas": "furn.bed2__current",
+   "room": "bed2",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed2_Night_W": {
+   "atlas": "furn.bed2__current",
+   "room": "bed2",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed2_Night_E": {
+   "atlas": "furn.bed2__current",
+   "room": "bed2",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed2_Wardrobe": {
+   "atlas": "furn.bed2__current",
+   "room": "bed2",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed2_Wardrobe_Gaps": {
+   "atlas": "furn.bed2__current",
+   "room": "bed2",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed2_Desk": {
+   "atlas": "furn.bed2__current",
+   "room": "bed2",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed2_Chair": {
+   "atlas": "furn.bed2__current",
+   "room": "bed2",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath2_Shower_Tray": {
+   "atlas": "furn.l1",
+   "room": "bath2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath2_Shower_Screen": {
+   "atlas": null,
+   "room": "bath2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath2_Shower_Head": {
+   "atlas": "furn.l1",
+   "room": "bath2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath2_Shower_Arm": {
+   "atlas": "furn.l1",
+   "room": "bath2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath2_WC": {
+   "atlas": "furn.l1",
+   "room": "bath2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath2_WC_Seat": {
+   "atlas": "furn.l1",
+   "room": "bath2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath2_WC_Cistern": {
+   "atlas": "furn.l1",
+   "room": "bath2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath2_Vanity": {
+   "atlas": "furn.l1",
+   "room": "bath2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath2_Vanity_Basin0": {
+   "atlas": "furn.l1",
+   "room": "bath2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath2_Vanity_Tap0": {
+   "atlas": "furn.out",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath2_Vanity_Mirror": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath3_Shower_Tray": {
+   "atlas": "furn.l1",
+   "room": "bath3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath3_Shower_Screen": {
+   "atlas": null,
+   "room": "bath3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath3_Shower_Head": {
+   "atlas": "furn.l1",
+   "room": "bath3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath3_Shower_Arm": {
+   "atlas": "furn.l1",
+   "room": "bath3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath3_WC": {
+   "atlas": "furn.l1",
+   "room": "bath3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath3_WC_Seat": {
+   "atlas": "furn.l1",
+   "room": "bath3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath3_WC_Cistern": {
+   "atlas": "furn.l1",
+   "room": "bath3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath3_Vanity": {
+   "atlas": "furn.l1",
+   "room": "bath3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath3_Vanity_Basin0": {
+   "atlas": "furn.l1",
+   "room": "bath3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath3_Vanity_Tap0": {
+   "atlas": "furn.out",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath3_Vanity_Mirror": {
+   "atlas": null,
+   "room": "bath3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed3_Rug": {
+   "atlas": "furn.bed3__current",
+   "room": "bed3",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed3_Bed": {
+   "atlas": "furn.bed3__current",
+   "room": "bed3",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed3_Night_W": {
+   "atlas": "furn.bed3__current",
+   "room": "bed3",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed3_Night_E": {
+   "atlas": "furn.bed3__current",
+   "room": "bed3",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed3_Dresser": {
+   "atlas": "furn.bed3__current",
+   "room": "bed3",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed3_Desk": {
+   "atlas": "furn.bed3__current",
+   "room": "bed3",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed3_Stool": {
+   "atlas": "furn.bed3__current",
+   "room": "bed3",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed3_Wardrobe": {
+   "atlas": "furn.bed3__current",
+   "room": "bed3",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed3_Wardrobe_Gaps": {
+   "atlas": "furn.bed3__current",
+   "room": "bed3",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_B1_Chair1": {
+   "atlas": "furn.out",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_B1_Chair2": {
+   "atlas": "furn.out",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_B1_Table": {
+   "atlas": "furn.out",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_B2_Table": {
+   "atlas": "furn.out",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_B2_Chair": {
+   "atlas": "furn.out",
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_B1_Plant__potted_plant_02_pot": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_B1_Plant__potted_plant_02_leaves": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_B1_Plant__potted_plant_02_dirt": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed2_Plant__potted_plant_02_pot": {
+   "atlas": null,
+   "room": "bed2",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed2_Plant__potted_plant_02_leaves": {
+   "atlas": null,
+   "room": "bed2",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bed2_Plant__potted_plant_02_dirt": {
+   "atlas": null,
+   "room": "bed2",
+   "option": "current",
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_MBath_0": {
+   "atlas": null,
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_MBath_1": {
+   "atlas": null,
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Closet_2": {
+   "atlas": null,
+   "room": "closet",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Closet_3": {
+   "atlas": null,
+   "room": "closet",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Master_4": {
+   "atlas": null,
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Master_5": {
+   "atlas": null,
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Master_6": {
+   "atlas": null,
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Nook_7": {
+   "atlas": null,
+   "room": "nook",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Nook_8": {
+   "atlas": null,
+   "room": "nook",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Hall_9": {
+   "atlas": null,
+   "room": "hall1",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Hall_10": {
+   "atlas": null,
+   "room": "hall1",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Hall_11": {
+   "atlas": null,
+   "room": "hall1",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Hall_12": {
+   "atlas": null,
+   "room": "hall1",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Hall_13": {
+   "atlas": null,
+   "room": "hall1",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Bed2_14": {
+   "atlas": null,
+   "room": "bed2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Bed2_15": {
+   "atlas": null,
+   "room": "bed2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Bath2_16": {
+   "atlas": null,
+   "room": "bath2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Bath2_17": {
+   "atlas": null,
+   "room": "bath2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Bath3_18": {
+   "atlas": null,
+   "room": "bath3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Bath3_19": {
+   "atlas": null,
+   "room": "bath3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Bed3_20": {
+   "atlas": null,
+   "room": "bed3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Bed3_21": {
+   "atlas": null,
+   "room": "bed3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Trim_Bed3_22": {
+   "atlas": null,
+   "room": "bed3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_0": {
+   "atlas": null,
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_Cable_0": {
+   "atlas": "fix.l1",
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_Rose_0": {
+   "atlas": "fix.l1",
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_1": {
+   "atlas": null,
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_Cable_1": {
+   "atlas": "fix.l1",
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_Rose_1": {
+   "atlas": "fix.l1",
+   "room": "master",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_2": {
+   "atlas": null,
+   "room": "bed2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_Cable_2": {
+   "atlas": "fix.l1",
+   "room": "bed2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_Rose_2": {
+   "atlas": "fix.l1",
+   "room": "bed2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_3": {
+   "atlas": null,
+   "room": "bed2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_Cable_3": {
+   "atlas": "fix.l1",
+   "room": "bed2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_Rose_3": {
+   "atlas": "fix.l1",
+   "room": "bed2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_4": {
+   "atlas": null,
+   "room": "bed3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_Cable_4": {
+   "atlas": "fix.l1",
+   "room": "bed3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_Rose_4": {
+   "atlas": "fix.l1",
+   "room": "bed3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_5": {
+   "atlas": null,
+   "room": "bed3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_Cable_5": {
+   "atlas": "fix.l1",
+   "room": "bed3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Globe_Rose_5": {
+   "atlas": "fix.l1",
+   "room": "bed3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Nook_Pendant": {
+   "atlas": "fix.l1",
+   "room": "nook",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Nook_Pendant_Glow": {
+   "atlas": null,
+   "room": "nook",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Nook_Pendant_Cable": {
+   "atlas": "fix.l1",
+   "room": "nook",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_MBath_Vanity_LED": {
+   "atlas": null,
+   "room": "mbath",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath2_Vanity_LED": {
+   "atlas": null,
+   "room": "bath2",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_Bath3_Vanity_LED": {
+   "atlas": null,
+   "room": "bath3",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_B1_central_Trim_0": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_B1_central_Trim_1": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_B2_bed3_Trim_0": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "UF_B2_bed3_Trim_1": {
+   "atlas": null,
+   "room": "exterior",
+   "option": null,
+   "floor": "FLOOR_L1"
+  },
+  "HY_Painting_Apiano__B": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Curtain_L__B": {
+   "atlas": null,
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Curtain_R__B": {
+   "atlas": null,
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_MoneyTree_0_0__B": {
+   "atlas": null,
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_MoneyTree_0_1__B": {
+   "atlas": null,
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_MoneyTree_1_0__B": {
+   "atlas": null,
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_MoneyTree_1_1__B": {
+   "atlas": null,
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Planter_0__B": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Planter_0_Soil__B": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Planter_1__B": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Planter_1_Soil__B": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Sofa_B_N": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Sofa_B_S": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Armchair_B_E": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Rug_B": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Dining_Round_Top": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYF_Dining_Round_Base": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYI_CoffeeTable_B__coffee_table_round_01": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Chair_B0__dining_chair_02": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Chair_B1__dining_chair_02": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Chair_B2__dining_chair_02": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Chair_B3__dining_chair_02": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  },
+  "HYI_Chair_B4__dining_chair_02": {
+   "atlas": "furn.living__B",
+   "room": "living",
+   "option": "B",
+   "floor": "FLOOR_L0"
+  }
  },
- "veg_scale": 1.3856788873672485,
- "tints": {
+ "rooms": [
+  {
+   "id": "living",
+   "name": "Living & Dining",
+   "box": [
+    0.0,
+    0.425,
+    8.15,
+    4.178
+   ],
+   "floor": 0,
+   "own_atlas": true
+  },
+  {
+   "id": "stairs",
+   "name": "Stairs",
+   "box": [
+    8.164,
+    0.429,
+    4.042,
+    1.142
+   ],
+   "floor": 0,
+   "own_atlas": false
+  },
+  {
+   "id": "toilet",
+   "name": "Guest WC",
+   "box": [
+    9.099,
+    1.577,
+    1.964,
+    1.89
+   ],
+   "floor": 0,
+   "own_atlas": false
+  },
+  {
+   "id": "tv",
+   "name": "TV Room",
+   "box": [
+    7.125,
+    3.5,
+    5.083,
+    4.5
+   ],
+   "floor": 0,
+   "own_atlas": true
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "box": [
+    7.21,
+    8.012,
+    4.999,
+    3.288
+   ],
+   "floor": 0,
+   "own_atlas": true
+  },
+  {
+   "id": "lobby",
+   "name": "Back Lobby",
+   "box": [
+    7.449,
+    11.311,
+    1.74,
+    1.416
+   ],
+   "floor": 0,
+   "own_atlas": false
+  },
+  {
+   "id": "laundry",
+   "name": "Laundry",
+   "box": [
+    9.19,
+    11.32,
+    3.012,
+    1.398
+   ],
+   "floor": 0,
+   "own_atlas": false
+  },
+  {
+   "id": "maid",
+   "name": "Maid's Room",
+   "box": [
+    7.219,
+    12.725,
+    2.856,
+    2.625
+   ],
+   "floor": 0,
+   "own_atlas": false
+  },
+  {
+   "id": "storage",
+   "name": "Storage",
+   "box": [
+    10.075,
+    12.715,
+    2.125,
+    0.985
+   ],
+   "floor": 0,
+   "own_atlas": false
+  },
+  {
+   "id": "maidbath",
+   "name": "Maid's Bath",
+   "box": [
+    10.076,
+    13.7,
+    2.125,
+    1.65
+   ],
+   "floor": 0,
+   "own_atlas": false
+  },
+  {
+   "id": "entrance",
+   "name": "Entrance",
+   "box": [
+    4.875,
+    4.602,
+    2.25,
+    2.25
+   ],
+   "floor": 0,
+   "own_atlas": false
+  },
+  {
+   "id": "mbath",
+   "name": "Master Bath",
+   "box": [
+    -0.082,
+    0.394,
+    1.962,
+    4.222
+   ],
+   "floor": 1,
+   "own_atlas": false
+  },
+  {
+   "id": "closet",
+   "name": "Walk-in Closet",
+   "box": [
+    1.975,
+    0.394,
+    2.071,
+    4.222
+   ],
+   "floor": 1,
+   "own_atlas": false
+  },
+  {
+   "id": "master",
+   "name": "Master Bedroom",
+   "box": [
+    4.127,
+    0.394,
+    4.141,
+    4.222
+   ],
+   "floor": 1,
+   "own_atlas": true
+  },
+  {
+   "id": "nook",
+   "name": "Sitting Nook",
+   "box": [
+    8.35,
+    0.394,
+    4.291,
+    4.263
+   ],
+   "floor": 1,
+   "own_atlas": true
+  },
+  {
+   "id": "stairs1",
+   "name": "Stairs (upper)",
+   "box": [
+    11.538,
+    0.394,
+    1.103,
+    3.0
+   ],
+   "floor": 1,
+   "own_atlas": false
+  },
+  {
+   "id": "bed2",
+   "name": "Bedroom 2",
+   "box": [
+    7.546,
+    4.752,
+    3.883,
+    4.167
+   ],
+   "floor": 1,
+   "own_atlas": true
+  },
+  {
+   "id": "hall1",
+   "name": "Hallway",
+   "box": [
+    11.511,
+    4.657,
+    1.13,
+    8.905
+   ],
+   "floor": 1,
+   "own_atlas": false
+  },
+  {
+   "id": "bath2",
+   "name": "Bath 2",
+   "box": [
+    7.546,
+    9.001,
+    3.883,
+    1.615
+   ],
+   "floor": 1,
+   "own_atlas": false
+  },
+  {
+   "id": "bath3",
+   "name": "Bath 3",
+   "box": [
+    7.546,
+    10.752,
+    3.883,
+    1.616
+   ],
+   "floor": 1,
+   "own_atlas": false
+  },
+  {
+   "id": "bed3",
+   "name": "Bedroom 3",
+   "box": [
+    7.546,
+    12.449,
+    5.095,
+    3.557
+   ],
+   "floor": 1,
+   "own_atlas": true
+  }
+ ],
+ "furniture": {
+  "living": [
+   {
+    "id": "current",
+    "name": "L-sofa, long table (as built)",
+    "file": "furn/living__current.glb"
+   },
+   {
+    "id": "B",
+    "name": "Facing sofas, round table",
+    "file": "furn/living__B.glb"
+   }
+  ],
+  "tv": [
+   {
+    "id": "current",
+    "name": "As built",
+    "file": "furn/tv__current.glb"
+   }
+  ],
+  "kitchen": [
+   {
+    "id": "current",
+    "name": "As built",
+    "file": "furn/kitchen__current.glb"
+   }
+  ],
+  "master": [
+   {
+    "id": "current",
+    "name": "As built",
+    "file": "furn/master__current.glb"
+   }
+  ],
+  "nook": [
+   {
+    "id": "current",
+    "name": "As built",
+    "file": "furn/nook__current.glb"
+   }
+  ],
+  "bed2": [
+   {
+    "id": "current",
+    "name": "As built",
+    "file": "furn/bed2__current.glb"
+   }
+  ],
+  "bed3": [
+   {
+    "id": "current",
+    "name": "As built",
+    "file": "furn/bed3__current.glb"
+   }
+  ]
+ },
+ "surfaces": {
+  "walls": {
+   "name": "Walls",
+   "materials": [
+    "HY_Wall"
+   ]
+  },
+  "floor": {
+   "name": "Floor",
+   "materials": [
+    "oak_wood_planks_material_HY_Floor_Interior"
+   ]
+  },
+  "ceiling": {
+   "name": "Ceiling",
+   "materials": [
+    "HY_Ceiling_Plaster"
+   ]
+  }
+ },
+ "finishes": {
+  "walls": [
+   {
+    "id": "current",
+    "name": "White (as built)"
+   },
+   {
+    "id": "warm",
+    "name": "Warm white",
+    "color": [
+     0.8,
+     0.72,
+     0.6
+    ]
+   },
+   {
+    "id": "sage",
+    "name": "Sage green",
+    "color": [
+     0.4,
+     0.46,
+     0.36
+    ]
+   },
+   {
+    "id": "clay",
+    "name": "Clay",
+    "color": [
+     0.62,
+     0.4,
+     0.3
+    ]
+   },
+   {
+    "id": "lime",
+    "name": "Lime plaster",
+    "polyhaven": "plastered_wall_04",
+    "size_m": 2.0,
+    "color": [
+     0.95,
+     0.92,
+     0.88
+    ],
+    "file": "finishes/walls_lime.webp"
+   },
+   {
+    "id": "stripe",
+    "name": "Stripe wallpaper",
+    "generate": "stripe",
+    "size_m": 0.6,
+    "file": "finishes/walls_stripe.webp"
+   }
+  ],
+  "floor": [
+   {
+    "id": "current",
+    "name": "Oak planks (as built)"
+   },
+   {
+    "id": "lightoak",
+    "name": "Light oak",
+    "polyhaven": "laminate_floor_02",
+    "size_m": 1.7,
+    "file": "finishes/floor_lightoak.webp"
+   },
+   {
+    "id": "herringbone",
+    "name": "Herringbone parquet",
+    "polyhaven": "herringbone_parquet",
+    "size_m": 2.4,
+    "file": "finishes/floor_herringbone.webp"
+   },
+   {
+    "id": "stone",
+    "name": "Large stone tiles",
+    "polyhaven": "floor_tiles_06",
+    "size_m": 3.0,
+    "file": "finishes/floor_stone.webp"
+   },
+   {
+    "id": "terrazzo",
+    "name": "Terrazzo",
+    "polyhaven": "terrazzo_tiles",
+    "size_m": 2.0,
+    "file": "finishes/floor_terrazzo.webp"
+   }
+  ]
+ },
+ "daylight": [
+  {
+   "id": "day",
+   "name": "Day",
+   "exposure": {
+    "outside": 1.0,
+    "inside": 2.0
+   }
+  },
+  {
+   "id": "golden",
+   "name": "Golden hour",
+   "sun": {
+    "azimuth": 250,
+    "elevation": 7,
+    "strength": 2.6,
+    "color": [
+     1.0,
+     0.58,
+     0.3
+    ]
+   },
+   "sky": {
+    "strength": 0.45,
+    "tint": [
+     1.0,
+     0.78,
+     0.6
+    ]
+   },
+   "exposure": {
+    "outside": 1.5,
+    "inside": 2.4
+   }
+  },
+  {
+   "id": "evening",
+   "name": "Evening",
+   "sun": {
+    "strength": 0.0
+   },
+   "sky": {
+    "strength": 0.035,
+    "tint": [
+     0.45,
+     0.55,
+     1.0
+    ]
+   },
+   "exposure": {
+    "outside": 3.0,
+    "inside": 2.6
+   }
+  }
+ ],
+ "lamps": [
+  {
+   "id": "down",
+   "name": "Downlights",
+   "lights": "Spot",
+   "glow": "Trim",
+   "on": true,
+   "glow_objects": [
+    "HYL_Trim_0",
+    "HYL_Trim_1",
+    "HYL_Trim_10",
+    "HYL_Trim_11",
+    "HYL_Trim_12",
+    "HYL_Trim_13",
+    "HYL_Trim_14",
+    "HYL_Trim_15",
+    "HYL_Trim_16",
+    "HYL_Trim_17",
+    "HYL_Trim_18",
+    "HYL_Trim_2",
+    "HYL_Trim_3",
+    "HYL_Trim_4",
+    "HYL_Trim_5",
+    "HYL_Trim_6",
+    "HYL_Trim_7",
+    "HYL_Trim_8",
+    "HYL_Trim_9",
+    "UF_B1_central_Trim_0",
+    "UF_B1_central_Trim_1",
+    "UF_B2_bed3_Trim_0",
+    "UF_B2_bed3_Trim_1",
+    "UF_Trim_Bath2_16",
+    "UF_Trim_Bath2_17",
+    "UF_Trim_Bath3_18",
+    "UF_Trim_Bath3_19",
+    "UF_Trim_Bed2_14",
+    "UF_Trim_Bed2_15",
+    "UF_Trim_Bed3_20",
+    "UF_Trim_Bed3_21",
+    "UF_Trim_Bed3_22",
+    "UF_Trim_Closet_2",
+    "UF_Trim_Closet_3",
+    "UF_Trim_Hall_10",
+    "UF_Trim_Hall_11",
+    "UF_Trim_Hall_12",
+    "UF_Trim_Hall_13",
+    "UF_Trim_Hall_9",
+    "UF_Trim_MBath_0",
+    "UF_Trim_MBath_1",
+    "UF_Trim_Master_4",
+    "UF_Trim_Master_5",
+    "UF_Trim_Master_6",
+    "UF_Trim_Nook_7",
+    "UF_Trim_Nook_8"
+   ]
+  },
+  {
+   "id": "pendant",
+   "name": "Pendants & globes",
+   "lights": "Pendant|Globe",
+   "glow": "Globe|Pendant_Glow",
+   "on": true,
+   "glow_objects": [
+    "UF_Globe_0",
+    "UF_Globe_1",
+    "UF_Globe_2",
+    "UF_Globe_3",
+    "UF_Globe_4",
+    "UF_Globe_5",
+    "UF_Nook_Pendant_Glow"
+   ]
+  },
+  {
+   "id": "led",
+   "name": "Vanity LEDs",
+   "lights": "Vanity_LEDLight",
+   "glow": "Vanity_LED$",
+   "on": true,
+   "glow_objects": [
+    "UF_Bath2_Vanity_LED",
+    "UF_Bath3_Vanity_LED",
+    "UF_MBath_Vanity_LED"
+   ]
+  }
+ ],
+ "tints": [
+  {
+   "id": "neutral",
+   "name": "As built",
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "warm",
+   "name": "Warmer",
+   "color": [
+    1.0,
+    0.86,
+    0.7
+   ]
+  },
+  {
+   "id": "cool",
+   "name": "Cooler",
+   "color": [
+    0.82,
+    0.92,
+    1.08
+   ]
+  }
+ ],
+ "components": [
+  "day",
+  "golden",
+  "evening",
+  "down",
+  "pendant",
+  "led"
+ ],
+ "veg_scale": {
+  "day": 1.586942195892334,
+  "golden": 0.6397843956947327,
+  "evening": 0.0433817133307457,
+  "down": 0.3042586147785187,
+  "pendant": 0.03518863394856453,
+  "led": 0.0008921991102397442
+ },
+ "veg_attrs": [
+  "LM_day",
+  "LM_golden",
+  "LM_evening",
+  "LM_down",
+  "LM_pendant",
+  "LM_led"
+ ],
+ "tints_baked": {
   "gravel_floor_material_HY_Gravel": "hue/saturation baked into the image",
   "leafy_grass_material_HY_Garden": "hue/saturation baked into the image"
  },
  "materials": {
-  "dark_wood_material_HY_Terrace_Slats": "opaque",
-  "HY_Curtain_Sheer": "sheer",
-  "HY_Fabric_Taupe": "opaque",
-  "HY_Downlight": "emit",
-  "HY_Rug_Beige": "opaque",
-  "HY_LED_Strip": "emit",
-  "HY_Glass": "glass",
-  "pachira_aquatica_01_bark": "plant",
-  "HY_Metal_Black": "opaque",
-  "coffee_table_round_01": "opaque",
-  "searsia_lucida": "plant",
-  "gravel_floor_material_HY_Gravel": "opaque",
-  "oak_wood_planks_material_HY_Door_DOOR_MAIN": "opaque",
-  "othonna_cerarioides_leaves": "plant",
-  "HY_Soil": "opaque",
-  "HY_Fabric_White": "opaque",
-  "HY_Rug_BlueCarpet": "opaque",
-  "HY_Rug_Light": "opaque",
-  "searsia_lucida_leaves": "plant",
-  "HY_Aluminium": "opaque",
-  "oak_wood_planks_material_HY_Door_DOOR_WALKWAY": "opaque",
-  "HY_Mirror": "mirror",
-  "pachira_aquatica_01_leaves": "plant",
-  "HY_Steel": "opaque",
-  "HY_Rug_Jute": "opaque",
-  "potted_plant_01_pot": "plant",
-  "HY_TerraceTile": "opaque",
-  "potted_plant_01_leaves": "plant",
-  "othonna_cerarioides": "plant",
-  "HY_Ceramic": "opaque",
-  "dining_chair_02": "opaque",
-  "HY_Globe_Opal": "emit",
-  "grass_ground_material_HY_Ground": "opaque",
-  "HY_Skirting": "opaque",
-  "oak_wood_planks_material_HY_Floor_Interior": "opaque",
-  "HY_Ceiling_Plaster": "opaque",
-  "HY_Teak": "opaque",
-  "HY_Rug_Grey": "opaque",
-  "HY_Oak_Light": "opaque",
-  "HY_Fabric_Grey": "opaque",
   "HY_Linen_White": "opaque",
-  "HY_Stone_White": "opaque",
+  "HY_Ceiling_Plaster@storage": "opaque",
+  "HY_Wall@mbath": "opaque",
   "HY_Glass_Thin": "glass",
-  "potted_plant_02_pot": "plant",
+  "oak_wood_planks_material_HY_Floor_Interior": "opaque",
+  "HY_Wall@maid": "opaque",
+  "HY_Fabric_Outdoor": "opaque",
+  "HY_Metal": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@bath2": "opaque",
+  "oak_wood_planks_material_HY_Door_DOOR_MAIN": "opaque",
+  "HY_Curtain_Sheer": "sheer",
+  "HY_Wall@hall1": "opaque",
+  "HY_Metal_Black": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@closet": "opaque",
+  "HY_Ceiling_Plaster@laundry": "opaque",
+  "HY_Ceiling_Plaster@living": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@master": "opaque",
+  "HY_Wall@stairs": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@lobby": "opaque",
+  "coffee_table_round_01": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@tv": "opaque",
+  "HY_Ceiling_Plaster@tv": "opaque",
+  "HY_Rug_Jute": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@bed2": "opaque",
+  "HY_Mirror": "mirror",
+  "oak_wood_planks_material_HY_Floor_Interior@living": "opaque",
+  "HY_Wall@bath2": "opaque",
+  "HY_Teak": "opaque",
+  "potted_plant_01_pot": "plant",
+  "HY_Ceiling_Plaster@master": "opaque",
+  "HY_Oak_Light": "opaque",
+  "othonna_cerarioides": "plant",
+  "HY_Wall@exterior": "opaque",
+  "HY_Ceiling_Plaster@maidbath": "opaque",
+  "HY_Wall@closet": "opaque",
+  "HY_Ceiling_Plaster@bath3": "opaque",
+  "dining_chair_02": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@exterior": "opaque",
+  "HY_Wall@storage": "opaque",
+  "HY_Painting_Apiano": "opaque",
   "potted_plant_02_leaves": "plant",
-  "leafy_grass_material_HY_Garden": "opaque",
-  "HY_Fabric_Sage": "opaque",
-  "oak_wood_planks_material_HY_Door_DOOR_TOILET": "opaque",
-  "HY_Lacquer_White": "opaque",
+  "HY_Wall@toilet": "opaque",
+  "HY_Wall@entrance": "opaque",
+  "HY_Rug_Beige": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@storage": "opaque",
+  "HY_Soil": "opaque",
+  "oak_wood_planks_material_HY_Door_DOOR_WALKWAY": "opaque",
+  "gravel_floor_material_HY_Gravel": "opaque",
+  "HY_Rug_BlueCarpet": "opaque",
+  "HY_Ceiling_Plaster@bed2": "opaque",
+  "HY_Steel": "opaque",
+  "HY_Rug_Grey": "opaque",
+  "HY_Ceiling_Plaster@entrance": "opaque",
+  "searsia_lucida_leaves": "plant",
+  "oak_wood_planks_material_HY_Floor_Interior@laundry": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@nook": "opaque",
+  "HY_Stone_White": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@entrance": "opaque",
+  "HY_Ceiling_Plaster@maid": "opaque",
+  "HY_Wall@tv": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@stairs": "opaque",
   "HY_Wall": "opaque",
   "oak_wood_planks_material_HY_Sleepers": "opaque",
-  "HY_Painting_Apiano": "opaque",
-  "HY_Fabric_Outdoor": "opaque",
-  "HY_Metal": "opaque"
+  "HY_Wall@bath3": "opaque",
+  "HY_Glass": "glass",
+  "HY_Wall@maidbath": "opaque",
+  "HY_Wall@bed3": "opaque",
+  "dark_wood_material_HY_Terrace_Slats": "opaque",
+  "HY_Wall@nook": "opaque",
+  "HY_Wall@kitchen": "opaque",
+  "HY_Ceiling_Plaster@kitchen": "opaque",
+  "othonna_cerarioides_leaves": "plant",
+  "HY_Wall@lobby": "opaque",
+  "HY_Ceiling_Plaster@exterior": "opaque",
+  "HY_Wall@master": "opaque",
+  "HY_Aluminium": "opaque",
+  "HY_Ceiling_Plaster@stairs": "opaque",
+  "HY_Wall@living": "opaque",
+  "HY_Wall@bed2": "opaque",
+  "HY_Globe_Opal": "emit",
+  "oak_wood_planks_material_HY_Door_DOOR_TOILET": "opaque",
+  "potted_plant_01_leaves": "plant",
+  "grass_ground_material_HY_Ground": "opaque",
+  "HY_Ceiling_Plaster": "opaque",
+  "HY_Ceiling_Plaster@bed3": "opaque",
+  "HY_Fabric_Sage": "opaque",
+  "leafy_grass_material_HY_Garden": "opaque",
+  "HY_Lacquer_White": "opaque",
+  "HY_Wall@laundry": "opaque",
+  "potted_plant_02_pot": "plant",
+  "HY_Fabric_Taupe": "opaque",
+  "HY_Downlight": "emit",
+  "oak_wood_planks_material_HY_Floor_Interior@kitchen": "opaque",
+  "HY_LED_Strip": "emit",
+  "oak_wood_planks_material_HY_Floor_Interior@toilet": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@maid": "opaque",
+  "pachira_aquatica_01_bark": "plant",
+  "HY_Fabric_White": "opaque",
+  "HY_Ceiling_Plaster@bath2": "opaque",
+  "HY_Rug_Light": "opaque",
+  "searsia_lucida": "plant",
+  "HY_Ceiling_Plaster@closet": "opaque",
+  "HY_TerraceTile": "opaque",
+  "pachira_aquatica_01_leaves": "plant",
+  "HY_Skirting": "opaque",
+  "HY_Ceramic": "opaque",
+  "HY_Fabric_Grey": "opaque"
  },
  "walkable": [
+  "HYF_Rug_B",
   "HYF_Rug_Living",
   "HYF_Rug_TV",
-  "HY_Floor_Interior",
+  "HY_Floor_Interior@ext",
+  "HY_Floor_Interior@kitchen",
+  "HY_Floor_Interior@l0",
+  "HY_Floor_Interior@living",
+  "HY_Floor_Interior@tv",
   "HY_Garden",
   "HY_Gravel",
   "HY_Ground",
-  "HY_L1_Balcony_Slab",
-  "HY_L1_Balcony_Tiles",
-  "HY_L1_Floor",
+  "HY_L1_Balcony_Slab@bed3",
+  "HY_L1_Balcony_Slab@ext",
+  "HY_L1_Balcony_Tiles@ext",
+  "HY_L1_Floor@ext",
+  "HY_L1_Floor@l1",
+  "HY_L1_Floor@master",
   "HY_Sleepers",
-  "HY_Stair_Treads",
-  "HY_Terrace",
+  "HY_Stair_Treads@ext",
+  "HY_Stair_Treads@l0",
+  "HY_Stair_Treads@tv",
+  "HY_Terrace@ext",
   "UF_Bed2_Rug",
   "UF_Bed3_Rug",
   "UF_Master_Rug",
   "UF_Nook_Rug"
  ],
  "occluders": [
+  "HYF_Rug_B",
   "HYF_Rug_Living",
   "HYF_Rug_TV",
   "HY_Boundary",
-  "HY_Ceiling",
-  "HY_Door_DOOR_MAIN",
-  "HY_Door_DOOR_TOILET",
-  "HY_Door_DOOR_WALKWAY",
-  "HY_Floor_Interior",
-  "HY_Frames",
+  "HY_Ceiling@bed2",
+  "HY_Ceiling@bed3",
+  "HY_Ceiling@ext",
+  "HY_Ceiling@kitchen",
+  "HY_Ceiling@l0",
+  "HY_Ceiling@living",
+  "HY_Ceiling@master",
+  "HY_Ceiling@tv",
+  "HY_Door_DOOR_MAIN@ext",
+  "HY_Door_DOOR_MAIN@l0",
+  "HY_Door_DOOR_TOILET@ext",
+  "HY_Door_DOOR_TOILET@l0",
+  "HY_Door_DOOR_TOILET@tv",
+  "HY_Door_DOOR_WALKWAY@ext",
+  "HY_Door_DOOR_WALKWAY@l0",
+  "HY_Floor_Interior@ext",
+  "HY_Floor_Interior@kitchen",
+  "HY_Floor_Interior@l0",
+  "HY_Floor_Interior@living",
+  "HY_Floor_Interior@tv",
+  "HY_Frames@ext",
+  "HY_Frames@l0",
+  "HY_Frames@tv",
   "HY_Garden",
   "HY_Gravel",
   "HY_Ground",
-  "HY_Handle_DOOR_MAIN",
-  "HY_Handle_DOOR_TOILET",
-  "HY_Handle_DOOR_WALKWAY",
-  "HY_L1_Balcony_Canopy",
-  "HY_L1_Balcony_Rail",
-  "HY_L1_Balcony_Slab",
-  "HY_L1_Balcony_Tiles",
-  "HY_L1_Floor",
-  "HY_L1_Frames",
-  "HY_L1_Parapet",
-  "HY_L1_Roof",
-  "HY_L1_Walls",
-  "HY_L1_Window_Slats",
-  "HY_Skirting",
+  "HY_Handle_DOOR_MAIN@ext",
+  "HY_Handle_DOOR_TOILET@l0",
+  "HY_Handle_DOOR_WALKWAY@ext",
+  "HY_Handle_DOOR_WALKWAY@l0",
+  "HY_L1_Balcony_Canopy@bed2",
+  "HY_L1_Balcony_Canopy@bed3",
+  "HY_L1_Balcony_Canopy@ext",
+  "HY_L1_Balcony_Canopy@master",
+  "HY_L1_Balcony_Rail@bed2",
+  "HY_L1_Balcony_Rail@bed3",
+  "HY_L1_Balcony_Rail@ext",
+  "HY_L1_Balcony_Rail@master",
+  "HY_L1_Balcony_Slab@bed3",
+  "HY_L1_Balcony_Slab@ext",
+  "HY_L1_Balcony_Tiles@bed2",
+  "HY_L1_Balcony_Tiles@bed3",
+  "HY_L1_Balcony_Tiles@ext",
+  "HY_L1_Balcony_Tiles@master",
+  "HY_L1_Floor@bed2",
+  "HY_L1_Floor@ext",
+  "HY_L1_Floor@l1",
+  "HY_L1_Floor@master",
+  "HY_L1_Floor@nook",
+  "HY_L1_Frames@bed2",
+  "HY_L1_Frames@bed3",
+  "HY_L1_Frames@ext",
+  "HY_L1_Frames@l1",
+  "HY_L1_Frames@master",
+  "HY_L1_Parapet@ext",
+  "HY_L1_Roof@ext",
+  "HY_L1_Roof@l1",
+  "HY_L1_Roof@master",
+  "HY_L1_Walls@bed2",
+  "HY_L1_Walls@bed3",
+  "HY_L1_Walls@ext",
+  "HY_L1_Walls@l1",
+  "HY_L1_Walls@master",
+  "HY_L1_Walls@nook",
+  "HY_L1_Window_Slats@ext",
+  "HY_L1_Window_Slats@l1",
+  "HY_Skirting@ext",
+  "HY_Skirting@kitchen",
+  "HY_Skirting@l0",
+  "HY_Skirting@living",
+  "HY_Skirting@tv",
   "HY_Sleepers",
-  "HY_Stair_Mass",
-  "HY_Stair_Rail",
-  "HY_Stair_Treads",
-  "HY_Terrace",
-  "HY_Terrace_Pergola",
-  "HY_Terrace_Roof",
-  "HY_Terrace_Slats",
-  "HY_W6_Frame",
-  "HausYas_Walls",
+  "HY_Stair_Mass@ext",
+  "HY_Stair_Mass@l0",
+  "HY_Stair_Mass@living",
+  "HY_Stair_Mass@tv",
+  "HY_Stair_Rail@master",
+  "HY_Stair_Rail@nook",
+  "HY_Stair_Treads@ext",
+  "HY_Stair_Treads@l0",
+  "HY_Stair_Treads@living",
+  "HY_Stair_Treads@nook",
+  "HY_Stair_Treads@tv",
+  "HY_Terrace@ext",
+  "HY_Terrace_Pergola@ext",
+  "HY_Terrace_Roof@ext",
+  "HY_Terrace_Roof@l0",
+  "HY_Terrace_Roof@living",
+  "HY_Terrace_Slats@ext",
+  "HY_Terrace_Slats@living",
+  "HY_W6_Frame@ext",
+  "HY_W6_Frame@living",
+  "HausYas_Walls@ext",
+  "HausYas_Walls@kitchen",
+  "HausYas_Walls@l0",
+  "HausYas_Walls@living",
+  "HausYas_Walls@tv",
   "UF_Bed2_Rug",
   "UF_Bed3_Rug",
   "UF_Master_Rug",
@@ -353,7 +3956,7 @@
    "name": "Kitchen",
    "pos": [
     12.2,
-    0.0,
+    -0.06,
     7.6
    ],
    "yaw": 2.09
@@ -437,16 +4040,10 @@
   ]
  ],
  "inside_max_y": 6.25,
- "exposure": {
-  "outside": 1.0,
-  "inside": 2.0,
-  "view": "AgX",
-  "look": "AgX - Medium High Contrast"
- },
  "sky": {
   "file": "sky.hdr",
   "rotation_z": 0.0,
   "strength": 1.0
  },
- "triangles": 346721
+ "triangles": 423268
 }

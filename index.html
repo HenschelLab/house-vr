@@ -7,16 +7,29 @@
 <style>
   html, body { margin: 0; height: 100%; overflow: hidden; background: #111; font: 14px/1.4 system-ui, sans-serif; color: #eee; }
   canvas { display: block; }
-  #panel { position: fixed; left: 12px; top: 12px; width: 240px; padding: 12px 14px; border-radius: 10px;
-           background: rgba(20, 20, 22, .78); backdrop-filter: blur(6px); }
-  #panel h1 { font-size: 15px; margin: 0 0 6px; }
+  .panel { position: fixed; top: 12px; width: 250px; max-height: calc(100% - 90px); overflow: auto; padding: 12px 14px;
+           border-radius: 10px; background: rgba(20, 20, 22, .8); backdrop-filter: blur(6px); }
+  #panel { left: 12px; }
+  #designPanel { right: 12px; width: 280px; }
+  .panel h1, .panel h2 { font-size: 15px; margin: 0 0 6px; }
   #status { color: #bbb; margin-bottom: 8px; }
-  #spawns button, #toggles button { display: block; width: 100%; margin: 3px 0; padding: 5px 8px; text-align: left;
-           border: 0; border-radius: 6px; background: #2c2c30; color: #eee; cursor: pointer; font: inherit; }
-  #spawns button:hover, #toggles button:hover { background: #3c3c42; }
+  button, select, input { font: inherit; color: #eee; background: #2c2c30; border: 0; border-radius: 6px; padding: 5px 8px; }
+  button { cursor: pointer; }
+  button:hover:not(:disabled), select:hover { background: #3c3c42; }
+  button:disabled { opacity: .45; cursor: default; }
+  #spawns button, #toggles button { display: block; width: 100%; margin: 3px 0; text-align: left; }
   #toggles { margin-top: 8px; }
   #help { margin-top: 8px; color: #999; font-size: 12px; }
   #help b { color: #ccc; font-weight: 600; }
+  #design .row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin: 6px 0; }
+  #design .row > span { width: 100%; color: #9ab; font-size: 12px; }
+  #design .row select { flex: 1; min-width: 0; }
+  #design .row.title { border-bottom: 1px solid #333; padding-bottom: 8px; margin-bottom: 10px; }
+  #design .row.title b { width: 100%; font-size: 15px; }
+  #design .row.ab, #design .row.saved { border-top: 1px solid #333; padding-top: 8px; }
+  #design .design { display: flex; gap: 4px; width: 100%; }
+  #design .design button:first-child { flex: 1; text-align: left; }
+  #design input { flex: 1; min-width: 0; }
 </style>
 <script type="importmap">
 { "imports": {
@@ -25,16 +38,21 @@
 </script>
 </head>
 <body>
-<div id="panel">
+<div id="panel" class="panel">
   <h1>HausYas</h1>
   <div id="status">Loading…</div>
   <div id="spawns"></div>
   <div id="toggles"><button id="upper">Hide upper floor (U)</button></div>
   <div id="help">
-    <b>Desktop:</b> drag to look, WASD to walk, click a floor to jump there, 1–9 for places.<br>
-    <b>VR:</b> point and pull the trigger to teleport, thumbstick left/right to turn,
-    A/X shows or hides the upper floor, B/Y goes to the next place.
+    <b>Desktop:</b> drag to look, WASD to walk, click a floor to jump there, 1–9 for places, B flips A/B.<br>
+    <b>VR:</b> trigger to teleport, thumbstick to turn. Left Y opens the design panel (point at it with
+    the right hand and pull the trigger), left X hides the upper floor, right A goes to the next place,
+    right B flips between A and the current design.
   </div>
+</div>
+<div id="designPanel" class="panel">
+  <h2>Design</h2>
+  <div id="design"></div>
 </div>
 <script type="module" src="main.js"></script>
 </body>

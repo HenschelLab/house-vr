@@ -1,0 +1,8 @@
+{
+ "walls.lime": "finishes/walls_lime.webp",
+ "walls.stripe": "finishes/walls_stripe.webp",
+ "floor.lightoak": "finishes/floor_lightoak.webp",
+ "floor.herringbone": "finishes/floor_herringbone.webp",
+ "floor.stone": "finishes/floor_stone.webp",
+ "floor.terrazzo": "finishes/floor_terrazzo.webp"
+}
