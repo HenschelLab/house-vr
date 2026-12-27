@@ -236,6 +236,37 @@ const menu = new Menu({ conf, man, roomAt, onSaveLink: async () => {
 menu.mountHTML($('design'));
 const vrPanel = menu.makeVR();
 
+// ------------------------------------------------------------ design name, shown for a moment in front of the viewer
+const toast = (() => {
+  const W = 1024, H = 150, cv = document.createElement('canvas');
+  cv.width = W; cv.height = H;
+  const tex = new THREE.CanvasTexture(cv);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  const mesh = new THREE.Mesh(new THREE.PlaneGeometry(0.62, 0.62 * H / W),
+    new THREE.MeshBasicMaterial({ map: tex, transparent: true, toneMapped: false, depthTest: false }));
+  mesh.renderOrder = 11;
+  mesh.position.set(0, -0.16, -0.9);
+  mesh.visible = false;
+  camera.add(mesh);
+  let timer = 0;
+  return (title, n) => {
+    const g = cv.getContext('2d');
+    g.clearRect(0, 0, W, H);
+    g.fillStyle = 'rgba(14,16,20,0.9)'; g.beginPath(); g.roundRect(0, 0, W, H, 34); g.fill();
+    g.fillStyle = '#9fb0bb'; g.font = '600 30px system-ui'; g.textBaseline = 'middle';
+    g.fillText(`Design ${n}`, 40, 42);
+    g.fillStyle = '#fff'; g.font = '700 52px system-ui';
+    let t = title; while (t.length > 1 && g.measureText(t).width > W - 80) t = t.slice(0, -2) + '…';
+    g.fillText(t, 40, 102);
+    tex.needsUpdate = true;
+    mesh.visible = true;
+    clearTimeout(timer);
+    timer = setTimeout(() => { mesh.visible = false; }, 2600);
+    status(`Design ${n}: ${title}`);
+  };
+})();
+menu.onDesign = toast;
+
 // ------------------------------------------------------------ VR controllers
 const factory = new XRControllerModelFactory();
 const controllers = [];
@@ -283,6 +314,7 @@ function pollControllers() {
       panelRay.set(_v, dir);
       const h = panelRay.intersectObject(vrPanel, false)[0];
       if (h) { ud.onPanel = h.uv; menu.pointVR(h.uv, false); }
+      else if (menu.vr.hover) { menu.vr.hover = null; menu.drawVR(); }
       ud.line.scale.z = h ? h.distance : 5;
     }
     if (ud.aiming) {
@@ -299,7 +331,7 @@ function pollControllers() {
     const pressed = (b) => !!(gp.buttons[b] && gp.buttons[b].pressed);
     const down = (b) => pressed(b) && !ud.prev[b];
     if (ud.hand === 'left') {
-      if (down(4)) toggleUpper();                               // X
+      if (down(4)) menu.nextDesign();                           // X: next design
       if (down(5)) { vrPanel.visible = !vrPanel.visible; menu.refresh(); }   // Y: design panel
     } else {
       if (down(4)) goSpawn(spawnIndex + 1);                      // A: next place
@@ -316,6 +348,7 @@ addEventListener('keydown', (e) => {
   keys.add(e.code);
   if (e.code === 'KeyU') toggleUpper();
   if (e.code === 'KeyB') menu.flipAB();
+  if (e.code === 'KeyN') menu.nextDesign();
   const d = e.code.match(/^Digit(\d)$/);
   if (d) goSpawn((+d[1] + 9) % 10);
 });

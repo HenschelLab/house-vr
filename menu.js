@@ -11,6 +11,11 @@ export class Menu {
     this.room = null;                   // the room the rows refer to
     this.pinned = false;                // true once the room was chosen by hand
     this.allRooms = false;              // walls and floor choices go to every room
+    this.history = [];                  // designs stepped through with X: [{ name, cfg }]
+    this.hi = -1;                       // position in history
+    this.nPreset = 0;                   // presets used so far; after them come random designs
+    this.designName = 'As built';
+    this.onDesign = null;               // (name) -> shown briefly in front of the viewer
     this.A = null;                      // saved configuration for A/B
     this.showingA = false;
     this.listeners = [];
@@ -30,10 +35,66 @@ export class Menu {
     return [];
   }
 
+  // ---------------------------------------------------------------- whole-house designs (X button)
+  presetCfg(p) {
+    const c = this.conf.defaults();
+    for (const r of Object.values(c.r)) { if (p.walls) r.walls = p.walls; if (p.floor) r.floor = p.floor; }
+    for (const [room, f] of Object.entries(p.furniture || {})) if (c.r[room]) c.r[room].f = f;
+    if (p.d) c.d = p.d;
+    if (p.t) c.t = p.t;
+    for (const [g, on] of Object.entries(p.lamps || {})) c.l[g] = on;
+    return c;
+  }
+
+  randomCfg() {
+    const m = this.man, pick = (a) => a[Math.floor(Math.random() * a.length)];
+    const name = (list, id) => (list.find((x) => x.id === id) || {}).name || id;
+    const c = this.conf.defaults();
+    const now = Object.values(this.conf.cfg.r)[0] || {};      // always a different wall and floor than shown
+    const walls = pick(m.finishes.walls.filter((x) => x.id !== now.walls)).id;
+    const floor = pick(m.finishes.floor.filter((x) => x.id !== now.floor)).id;
+    for (const r of Object.values(c.r)) { r.walls = walls; r.floor = floor; }
+    for (const [room, opts] of Object.entries(m.furniture)) if (c.r[room] && opts.length > 1) c.r[room].f = pick(opts).id;
+    c.d = pick(m.daylight).id;
+    c.t = pick(m.tints).id;
+    if (c.d === 'day') for (const g of m.lamps) c.l[g.id] = Math.random() < 0.5 ? 1 : 0;   // lamps matter less by day
+    const label = [name(m.finishes.walls, walls), name(m.finishes.floor, floor), name(m.daylight, c.d)]
+      .map((x) => x.replace(/\s*\(as built\)/i, ''));
+    return { name: label.join(' · '), cfg: c };
+  }
+
+  nextDesign() {
+    if (this.hi < this.history.length - 1) return this.showDesign(this.hi + 1);
+    if (!this.history.length) { this.history.push({ name: this.designName, cfg: this.conf.clone() }); this.hi = 0; }
+    const presets = this.man.designs || [], cur = JSON.stringify(this.conf.cfg);
+    let d = null;
+    while (!d && this.nPreset < presets.length) {          // curated looks first, skipping the one shown
+      const p = presets[this.nPreset++], c = this.presetCfg(p);
+      if (JSON.stringify(c) !== cur) d = { name: p.name, cfg: c };
+    }
+    if (!d) for (let k = 0; k < 8; k++) { d = this.randomCfg(); if (JSON.stringify(d.cfg) !== cur) break; }
+    this.history.push(d);
+    if (this.history.length > 50) this.history.shift();
+    this.showDesign(this.history.length - 1);
+  }
+
+  prevDesign() { if (this.hi > 0) this.showDesign(this.hi - 1); }
+
+  showDesign(i) {
+    this.hi = i;
+    const d = this.history[i];
+    this.showingA = false;
+    this.designName = d.name;
+    this.conf.set(this.conf.clone(d.cfg)).then(() => this.refresh());
+    this.refresh();
+    if (this.onDesign) this.onDesign(d.name, i + 1);
+  }
+
   // one list of rows both UIs draw
   rows() {
     const cfg = this.conf.cfg, room = this.room, R = [];
     R.push({ kind: 'title', label: room ? this.roomName(room) : 'Outside', sub: this.pinned ? 'chosen' : 'where you stand' });
+    R.push({ kind: 'design', label: 'Design · X button', text: this.designName });
     if (room) {
       const opts = this.options('f', room);
       if (opts.length > 1) R.push({ kind: 'choice', slot: 'f', label: 'Furniture', room, opts, value: cfg.r[room].f });
@@ -55,6 +116,7 @@ export class Menu {
 
   change(fn) {
     if (this.showingA) { this.showingA = false; }
+    this.designName = 'Custom';
     const c = this.conf.clone();
     fn(c);
     this.conf.set(c).then(() => this.refresh());
@@ -122,6 +184,13 @@ export class Menu {
           sel.onchange = () => this.pick(row, sel.value);
           line.innerHTML = `<span>${row.label}</span>`;
           line.appendChild(sel);
+        } else if (row.kind === 'design') {
+          const prev = document.createElement('button'), next = document.createElement('button'), name = document.createElement('b');
+          prev.textContent = '◀'; prev.title = 'Previous design'; prev.disabled = this.hi <= 0; prev.onclick = () => this.prevDesign();
+          next.textContent = 'Next design ▶'; next.title = 'Next design (N key, X button in VR)'; next.onclick = () => this.nextDesign();
+          name.textContent = row.text;
+          line.innerHTML = '<span>Design</span>';
+          line.append(prev, name, next);
         } else if (row.kind === 'toggle') {
           line.innerHTML = `<label><input type="checkbox" ${row.value ? 'checked' : ''}> ${row.label}</label>`;
           line.querySelector('input').onchange = () => this.toggle(row);
@@ -183,21 +252,22 @@ export class Menu {
   }
 
   // ---------------------------------------------------------------- VR panel (canvas on the left controller)
+  // 30 cm wide, drawn at 768 px across (about 2.6 px per mm). The canvas keeps one size (a texture that
+  // changes size is re-allocated); the plane shows only its used top part.
   makeVR() {
-    const W = 512, ROW = 56;
+    const W = 768, ROW = 92, PAD = 10, MAXROWS = 14, M = 0.30;
     const canvas = document.createElement('canvas');
     canvas.width = W;
-    canvas.height = ROW * 12;
+    canvas.height = PAD * 2 + ROW * MAXROWS;
     const tex = new THREE.CanvasTexture(canvas);
     tex.colorSpace = THREE.SRGBColorSpace;
-    const h = 0.22 * canvas.height / W;
-    const mesh = new THREE.Mesh(new THREE.PlaneGeometry(0.22, h),
+    tex.anisotropy = 8;
+    const mesh = new THREE.Mesh(new THREE.PlaneGeometry(M, M),
       new THREE.MeshBasicMaterial({ map: tex, transparent: true, toneMapped: false, depthTest: false }));
     mesh.renderOrder = 10;
-    mesh.position.set(0, 0.05, -0.11);
-    mesh.rotation.x = -0.9;
+    mesh.rotation.x = -0.75;               // tilted towards the eye when the wrist is turned up
     mesh.visible = false;
-    this.vr = { canvas, tex, mesh, W, ROW, hover: null };
+    this.vr = { canvas, tex, mesh, W, ROW, PAD, M, hover: null };
     this.listeners.push(() => this.drawVR());
     this.drawVR();
     return mesh;
@@ -205,68 +275,109 @@ export class Menu {
 
   drawVR() {
     if (!this.vr) return;
-    const { canvas, tex, W, ROW, hover } = this.vr;
+    const { canvas, tex, W, ROW, PAD, M, hover } = this.vr;
     const g = canvas.getContext('2d');
     const rows = this.rows();
-    canvas.height = ROW * rows.length + 8;
+    const used = PAD * 2 + ROW * rows.length;
+    const X = 30, AL = W - 190, AR = W - 80;          // text start, left and right arrow centres
+    const arrow = (cx, y, dir, hot) => {
+      g.fillStyle = hot ? '#7fd4ff' : '#26313a';
+      g.beginPath(); g.arc(cx, y + ROW / 2, 34, 0, 7); g.fill();
+      g.fillStyle = hot ? '#0b1116' : '#9fe0ff';
+      g.beginPath();
+      const s = 15, cy = y + ROW / 2;
+      if (dir < 0) { g.moveTo(cx + s * 0.6, cy - s); g.lineTo(cx - s * 0.8, cy); g.lineTo(cx + s * 0.6, cy + s); }
+      else { g.moveTo(cx - s * 0.6, cy - s); g.lineTo(cx + s * 0.8, cy); g.lineTo(cx - s * 0.6, cy + s); }
+      g.fill();
+    };
+    const fit = (text, font, max) => {           // shorten a value that would run into the arrows
+      g.font = font;
+      if (g.measureText(text).width <= max) return text;
+      while (text.length > 1 && g.measureText(text + '…').width > max) text = text.slice(0, -1);
+      return text + '…';
+    };
     g.clearRect(0, 0, W, canvas.height);
-    g.fillStyle = 'rgba(18,18,22,0.92)';
-    g.beginPath(); g.roundRect(0, 0, W, canvas.height, 22); g.fill();
+    g.fillStyle = 'rgba(14,16,20,0.96)';
+    g.beginPath(); g.roundRect(0, 0, W, used, 30); g.fill();
+    g.strokeStyle = 'rgba(127,212,255,0.35)'; g.lineWidth = 3;
+    g.beginPath(); g.roundRect(1.5, 1.5, W - 3, used - 3, 29); g.stroke();
+    g.textBaseline = 'middle';
     rows.forEach((row, i) => {
-      const y = 4 + i * ROW;
-      const hot = hover && hover.row === i;
-      if (hot && row.kind !== 'title') { g.fillStyle = 'rgba(127,212,255,0.16)'; g.fillRect(8, y + 3, W - 16, ROW - 6); }
-      g.fillStyle = '#eee';
-      g.textBaseline = 'middle';
-      if (row.kind === 'title') {
-        g.font = '600 28px system-ui'; g.fillText(row.label, 22, y + ROW / 2 - 6);
-        g.font = '18px system-ui'; g.fillStyle = '#9ab'; g.fillText(row.sub, 22, y + ROW / 2 + 18);
-        g.fillStyle = '#7fd4ff'; g.font = '30px system-ui'; g.fillText('◂', W - 96, y + ROW / 2); g.fillText('▸', W - 46, y + ROW / 2);
-      } else if (row.kind === 'choice') {
-        g.font = '20px system-ui'; g.fillStyle = '#9ab'; g.fillText(row.label, 22, y + 16);
-        const o = row.opts.find((x) => x.id === row.value);
-        g.font = '24px system-ui'; g.fillStyle = '#fff'; g.fillText(o ? o.name : row.value, 22, y + 40);
-        g.fillStyle = '#7fd4ff'; g.font = '30px system-ui'; g.fillText('◂', W - 96, y + ROW / 2); g.fillText('▸', W - 46, y + ROW / 2);
+      const y = PAD + i * ROW;
+      const h = hover && hover.row === i ? hover : null;
+      if (i > 0) { g.fillStyle = 'rgba(255,255,255,0.07)'; g.fillRect(X, y, W - 2 * X, 2); }
+      if (h && row.kind !== 'title') { g.fillStyle = 'rgba(127,212,255,0.14)'; g.beginPath(); g.roundRect(10, y + 4, W - 20, ROW - 8, 16); g.fill(); }
+      if (row.kind === 'title' || row.kind === 'choice' || row.kind === 'design') {
+        const title = row.kind === 'title';
+        const o = row.kind === 'choice' ? row.opts.find((x) => x.id === row.value) : { name: row.text };
+        g.fillStyle = title ? '#ffffff' : '#b9c6cf';
+        g.font = title ? '700 40px system-ui' : '500 26px system-ui';
+        g.fillText(title ? fit(row.label, '700 40px system-ui', AL - 50 - X) : row.label, X, y + (title ? 36 : 26));
+        g.fillStyle = title ? '#9fb0bb' : '#ffffff';
+        const font = title ? '24px system-ui' : '600 34px system-ui';
+        g.font = font;
+        g.fillText(fit(title ? row.sub : (o ? o.name : row.value), font, AL - 50 - X), X, y + (title ? 70 : 62));
+        arrow(AL, y, -1, h && h.col === 'left');
+        arrow(AR, y, 1, h && h.col === 'right');
       } else if (row.kind === 'toggle') {
-        g.font = '24px system-ui'; g.fillText(row.label, 22, y + ROW / 2);
-        g.fillStyle = row.value ? '#7fd4ff' : '#444';
-        g.beginPath(); g.roundRect(W - 96, y + 14, 70, 28, 14); g.fill();
-        g.fillStyle = '#fff'; g.beginPath(); g.arc(row.value ? W - 40 : W - 82, y + 28, 11, 0, 7); g.fill();
+        g.fillStyle = '#ffffff'; g.font = '600 32px system-ui';
+        g.fillText(fit(row.label, '600 32px system-ui', W - 210 - X), X, y + ROW / 2);
+        g.fillStyle = row.value ? '#7fd4ff' : '#3b434a';
+        g.beginPath(); g.roundRect(W - 170, y + ROW / 2 - 24, 120, 48, 24); g.fill();
+        g.fillStyle = '#ffffff'; g.beginPath(); g.arc(row.value ? W - 74 : W - 146, y + ROW / 2, 19, 0, 7); g.fill();
+        g.fillStyle = row.value ? '#7fd4ff' : '#7d8890'; g.font = '600 22px system-ui';
+        g.fillText(row.value ? 'on' : 'off', W - 222, y + ROW / 2);
       } else if (row.kind === 'ab') {
-        g.font = '22px system-ui';
-        g.fillStyle = '#2c2c34'; g.beginPath(); g.roundRect(18, y + 8, 220, ROW - 16, 10); g.fill();
-        g.beginPath(); g.roundRect(W - 238, y + 8, 220, ROW - 16, 10); g.fill();
-        g.fillStyle = '#fff';
-        g.fillText('Keep as A', 40, y + ROW / 2);
-        g.fillText(this.A ? (this.showingA ? 'Back (B button)' : 'Show A (B button)') : '—', W - 222, y + ROW / 2);
+        const bw = (W - 2 * X - 20) / 2;
+        [[X, 'Keep as A', true], [X + bw + 20, this.A ? (this.showingA ? 'Back (B button)' : 'Show A (B button)') : 'Show A: keep one first', !!this.A]]
+          .forEach(([bx, label, on], k) => {
+            const hot = h && (k === 0 ? h.x < W / 2 : h.x >= W / 2) && on;
+            g.fillStyle = hot ? '#7fd4ff' : '#26313a';
+            g.beginPath(); g.roundRect(bx, y + 12, bw, ROW - 24, 16); g.fill();
+            g.fillStyle = hot ? '#0b1116' : (on ? '#ffffff' : '#7d8890');
+            g.font = '600 28px system-ui'; g.textAlign = 'center';
+            g.fillText(fit(label, '600 28px system-ui', bw - 24), bx + bw / 2, y + ROW / 2);
+            g.textAlign = 'start';
+          });
       }
     });
     tex.needsUpdate = true;
-    const h = 0.22 * canvas.height / W;
+    // show only the used top part of the canvas, bottom edge at the controller
+    const frac = used / canvas.height, hM = M * used / W;
+    const geo = new THREE.PlaneGeometry(M, hM);
+    const uv = geo.attributes.uv;
+    for (let k = 0; k < uv.count; k++) uv.setY(k, 1 - (1 - uv.getY(k)) * frac);
     this.vr.mesh.geometry.dispose();
-    this.vr.mesh.geometry = new THREE.PlaneGeometry(0.22, h);
+    this.vr.mesh.geometry = geo;
+    const a = this.vr.mesh.rotation.x;                 // centre half a height up the tilted plane
+    this.vr.mesh.position.set(0, 0.04 + Math.cos(a) * hM / 2, -0.07 + Math.sin(a) * hM / 2);
     this.vr.rows = rows;
+    this.vr.used = used;
   }
 
   // uv of a ray hit on the panel -> row and column; click=true performs the action
   pointVR(uv, click) {
-    const { canvas, W, ROW } = this.vr;
+    const { canvas, W, ROW, PAD } = this.vr;
     const px = uv.x * W, py = (1 - uv.y) * canvas.height;
-    const i = Math.floor((py - 4) / ROW);
+    const i = Math.floor((py - PAD) / ROW);
     const rows = this.vr.rows || this.rows();
-    const prev = this.vr.hover && this.vr.hover.row;
-    this.vr.hover = i >= 0 && i < rows.length ? { row: i } : null;
-    if (prev !== (this.vr.hover && this.vr.hover.row)) this.drawVR();
+    const right = px > W - 135, left = px > W - 245 && !right;
+    const col = right ? 'right' : left ? 'left' : 'text';
+    const prev = this.vr.hover;
+    this.vr.hover = i >= 0 && i < rows.length ? { row: i, col, x: px } : null;
+    const changed = !prev !== !this.vr.hover || (prev && (prev.row !== this.vr.hover.row || prev.col !== this.vr.hover.col
+      || (prev.x < W / 2) !== (this.vr.hover.x < W / 2)));
+    if (changed) this.drawVR();
     if (!click || !this.vr.hover) return;
     const row = rows[i];
-    const right = px > W - 70, left = px > W - 120 && !right;
     if (row.kind === 'title') {
       const ids = this.rooms().map((r) => r.id);
       const k = ids.indexOf(this.room);
       if (left || right) { this.pinned = true; this.room = ids[(k + (right ? 1 : -1) + ids.length) % ids.length]; }
       else { this.pinned = false; this.room = this.roomAt(); }
       this.refresh();
-    } else if (row.kind === 'choice') this.step(row, left ? -1 : 1);
+    } else if (row.kind === 'design') { if (left) this.prevDesign(); else this.nextDesign(); }
+    else if (row.kind === 'choice') this.step(row, left ? -1 : 1);
     else if (row.kind === 'toggle') this.toggle(row);
     else if (row.kind === 'ab') { if (px < W / 2) this.saveA(); else this.flipAB(); }
   }

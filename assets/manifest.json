@@ -4112,5 +4112,60 @@
   "rotation_z": 0.0,
   "strength": 1.0
  },
- "triangles": 423268
+ "triangles": 423268,
+ "designs": [
+  {
+   "id": "asbuilt",
+   "name": "As built"
+  },
+  {
+   "id": "nordic",
+   "name": "Nordic light",
+   "walls": "warm",
+   "floor": "lightoak",
+   "d": "day",
+   "t": "neutral"
+  },
+  {
+   "id": "stone",
+   "name": "Stone & sage",
+   "walls": "sage",
+   "floor": "lightstone",
+   "d": "golden",
+   "t": "warm",
+   "furniture": {
+    "living": "B"
+   }
+  },
+  {
+   "id": "parquet",
+   "name": "Parquet evening",
+   "walls": "clay",
+   "floor": "herringbone",
+   "d": "evening",
+   "t": "warm"
+  },
+  {
+   "id": "gallery",
+   "name": "Gallery",
+   "walls": "lime",
+   "floor": "terrazzo",
+   "d": "day",
+   "t": "cool",
+   "lamps": {
+    "pendant": 0
+   }
+  },
+  {
+   "id": "townhouse",
+   "name": "Townhouse",
+   "walls": "stripe",
+   "floor": "herringbone",
+   "d": "golden",
+   "t": "neutral",
+   "furniture": {
+    "living": "B"
+   }
+  }
+ ]
 }
