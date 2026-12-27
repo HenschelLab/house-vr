@@ -73,6 +73,25 @@ export class Configurator {
     return w;
   }
 
+  // Eyes adapt: the inside exposure of each daylight preset is set for all lamps on. With fewer
+  // lamps the interior gets brighter exposure, by the ratio of the mean light on the walls (max 12x).
+  adapt(cfg) {
+    let ref = 0, cur = 0;
+    const w = this.weights(cfg);
+    for (const a of Object.values(this.man.atlases)) {
+      const c = a.components, day = c[cfg.d];
+      if (!day || day.mean === undefined) continue;
+      ref += day.mean; cur += day.mean;
+      for (const g of this.man.lamps) {
+        const m = (c[g.id] && c[g.id].mean) || 0;
+        ref += m;
+        const t = w[g.id];
+        cur += m * (0.2126 * t.r + 0.7152 * t.g + 0.0722 * t.b);
+      }
+    }
+    return cur > 0 ? Math.min(12, Math.max(1, ref / cur)) : 1;
+  }
+
   atlasKey(base, cfg) {      // shell.<room> of a room with options is stored per option
     const room = base.startsWith('shell.') ? base.slice(6) : null;
     return room && this.man.shell_by_option.includes(room) ? `${base}@${cfg.r[room].f}` : base;
@@ -204,7 +223,8 @@ export class Configurator {
       this.scene.backgroundIntensity = (man.sky.strength || 1) * ((d.sky && d.sky.strength) ?? 1);
       this.scene.environmentIntensity = this.scene.backgroundIntensity;
     }
-    this.exposure = d.exposure || { outside: 1, inside: 2 };
+    const ex = d.exposure || { outside: 1, inside: 2 };
+    this.exposure = { outside: ex.outside, inside: ex.inside * this.adapt(cfg) };
     if (this.onChange) this.onChange(cfg);
   }
 

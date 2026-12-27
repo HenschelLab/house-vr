@@ -1,11 +1,11 @@
 {
  "version": 2,
- "generated": "2026-12-27 00:18",
+ "generated": "2026-12-27 17:52",
  "settings": {
   "plants": "low",
   "lm": 1024,
   "lm_rest": 2048,
-  "samples": 256,
+  "samples": 512,
   "lamp_samples": 128,
   "tex": 1024
  },
@@ -15,32 +15,32 @@
    "components": {
     "day": {
      "file": "lm/shell.ext__day.webp",
-     "k": 0.0030845005530864,
+     "k": 0.003086220473051071,
      "L": 10.001408194392809
     },
     "golden": {
      "file": "lm/shell.ext__golden.webp",
-     "k": 0.0011928293388336897,
+     "k": 0.0011795131722465158,
      "L": 10.001408194392809
     },
     "evening": {
      "file": "lm/shell.ext__evening.webp",
-     "k": 8.628370414953679e-05,
+     "k": 8.58845523907803e-05,
      "L": 10.001408194392809
     },
     "down": {
      "file": "lm/shell.ext__down.webp",
-     "k": 0.0006077507277950644,
+     "k": 0.0006364419823512435,
      "L": 10.001408194392809
     },
     "pendant": {
      "file": "lm/shell.ext__pendant.webp",
-     "k": 5.133852391736582e-05,
+     "k": 5.558101474889554e-05,
      "L": 10.001408194392809
     },
     "led": {
      "file": "lm/shell.ext__led.webp",
-     "k": 0.00040850843652151525,
+     "k": 0.00041756697464734316,
      "L": 10.001408194392809
     }
    }
@@ -50,33 +50,39 @@
    "components": {
     "day": {
      "file": "lm/shell.kitchen__day.webp",
-     "k": 0.0002711282577365637,
-     "L": 10.001408194392809
+     "k": 0.00019453023560345173,
+     "L": 10.001408194392809,
+     "mean": 0.008947662077844143
     },
     "golden": {
      "file": "lm/shell.kitchen__golden.webp",
-     "k": 0.0004512773302849382,
-     "L": 10.001408194392809
+     "k": 0.00047861941857263446,
+     "L": 10.001408194392809,
+     "mean": 0.01855878345668316
     },
     "evening": {
      "file": "lm/shell.kitchen__evening.webp",
-     "k": 7.245889264595462e-06,
-     "L": 10.001408194392809
+     "k": 6.625666173931677e-06,
+     "L": 10.001408194392809,
+     "mean": 0.0001838599710026756
     },
     "down": {
      "file": "lm/shell.kitchen__down.webp",
-     "k": 0.0014510086039081216,
-     "L": 10.001408194392809
+     "k": 0.0014617393026128411,
+     "L": 10.001408194392809,
+     "mean": 0.3627600073814392
     },
     "pendant": {
      "file": "lm/shell.kitchen__pendant.webp",
-     "k": 1.6957172192633152e-05,
-     "L": 10.001408194392809
+     "k": 1.4820950127614196e-05,
+     "L": 10.001408194392809,
+     "mean": 0.002768316539004445
     },
     "led": {
      "file": "lm/shell.kitchen__led.webp",
-     "k": 6.132185035312432e-07,
-     "L": 10.001408194392809
+     "k": 4.3954247530564317e-07,
+     "L": 10.001408194392809,
+     "mean": 6.11116920481436e-05
     }
    }
   },
@@ -85,33 +91,39 @@
    "components": {
     "day": {
      "file": "lm/shell.l0__day.webp",
-     "k": 0.00015355055802501738,
-     "L": 10.001408194392809
+     "k": 9.763180423760787e-05,
+     "L": 10.001408194392809,
+     "mean": 0.0050203860737383366
     },
     "golden": {
      "file": "lm/shell.l0__golden.webp",
-     "k": 0.0003112127014901489,
-     "L": 10.001408194392809
+     "k": 0.0003039305447600782,
+     "L": 10.001408194392809,
+     "mean": 0.011687564663589
     },
     "evening": {
      "file": "lm/shell.l0__evening.webp",
-     "k": 3.863757228828035e-06,
-     "L": 10.001408194392809
+     "k": 3.6725280097016366e-06,
+     "L": 10.001408194392809,
+     "mean": 0.00010546984412940219
     },
     "down": {
      "file": "lm/shell.l0__down.webp",
-     "k": 0.001038328162394464,
-     "L": 10.001408194392809
+     "k": 0.001034962828271091,
+     "L": 10.001408194392809,
+     "mean": 0.05872594937682152
     },
     "pendant": {
      "file": "lm/shell.l0__pendant.webp",
-     "k": 0.00017593734082765877,
-     "L": 10.001408194392809
+     "k": 0.00018794805509969592,
+     "L": 10.001408194392809,
+     "mean": 0.012488901615142822
     },
     "led": {
      "file": "lm/shell.l0__led.webp",
-     "k": 5.912477718084119e-05,
-     "L": 10.001408194392809
+     "k": 7.006534724496305e-05,
+     "L": 10.001408194392809,
+     "mean": 0.0031156858894973993
     }
    }
   },
@@ -120,33 +132,39 @@
    "components": {
     "day": {
      "file": "lm/shell.living@current__day.webp",
-     "k": 5.9485522797331214e-05,
-     "L": 10.001408194392809
+     "k": 9.985643555410206e-05,
+     "L": 10.001408194392809,
+     "mean": 0.009638156741857529
     },
     "golden": {
      "file": "lm/shell.living@current__golden.webp",
-     "k": 9.394298831466585e-05,
-     "L": 10.001408194392809
+     "k": 0.00010727744665928185,
+     "L": 10.001408194392809,
+     "mean": 0.009538129903376102
     },
     "evening": {
      "file": "lm/shell.living@current__evening.webp",
-     "k": 1.0406847650301643e-06,
-     "L": 10.001408194392809
+     "k": 2.8726358323183376e-06,
+     "L": 10.001408194392809,
+     "mean": 0.00016936623433139175
     },
     "down": {
      "file": "lm/shell.living@current__down.webp",
-     "k": 0.0017757534515112638,
-     "L": 10.001408194392809
+     "k": 0.0017245153430849314,
+     "L": 10.001408194392809,
+     "mean": 0.28288838267326355
     },
     "pendant": {
      "file": "lm/shell.living@current__pendant.webp",
-     "k": 0.0019189665326848626,
-     "L": 10.001408194392809
+     "k": 0.0019057148601859808,
+     "L": 10.001408194392809,
+     "mean": 0.15502966940402985
     },
     "led": {
      "file": "lm/shell.living@current__led.webp",
-     "k": 6.203973316587508e-05,
-     "L": 10.001408194392809
+     "k": 7.431412814185023e-05,
+     "L": 10.001408194392809,
+     "mean": 0.0020679922308772802
     }
    }
   },
@@ -155,33 +173,39 @@
    "components": {
     "day": {
      "file": "lm/shell.tv__day.webp",
-     "k": 0.00024410484184045345,
-     "L": 10.001408194392809
+     "k": 0.00018328857549931854,
+     "L": 10.001408194392809,
+     "mean": 0.006376550067216158
     },
     "golden": {
      "file": "lm/shell.tv__golden.webp",
-     "k": 0.00046760792611166835,
-     "L": 10.001408194392809
+     "k": 0.0004723339225165546,
+     "L": 10.001408194392809,
+     "mean": 0.020230073481798172
     },
     "evening": {
      "file": "lm/shell.tv__evening.webp",
-     "k": 6.689087058475707e-06,
-     "L": 10.001408194392809
+     "k": 6.311153811111581e-06,
+     "L": 10.001408194392809,
+     "mean": 0.0001409809192409739
     },
     "down": {
      "file": "lm/shell.tv__down.webp",
-     "k": 0.0008854866027832031,
-     "L": 10.001408194392809
+     "k": 0.0008701427723281085,
+     "L": 10.001408194392809,
+     "mean": 0.2384510040283203
     },
     "pendant": {
      "file": "lm/shell.tv__pendant.webp",
-     "k": 0.000457343936432153,
-     "L": 10.001408194392809
+     "k": 0.00045500724809244275,
+     "L": 10.001408194392809,
+     "mean": 0.02316003292798996
     },
     "led": {
      "file": "lm/shell.tv__led.webp",
-     "k": 9.446547483094037e-05,
-     "L": 10.001408194392809
+     "k": 0.00010281747381668538,
+     "L": 10.001408194392809,
+     "mean": 0.0013566042762249708
     }
    }
   },
@@ -190,33 +214,39 @@
    "components": {
     "day": {
      "file": "lm/shell.bed2__day.webp",
-     "k": 0.00014446908608078957,
-     "L": 10.001408194392809
+     "k": 0.00019296463869977742,
+     "L": 10.001408194392809,
+     "mean": 0.024383410811424255
     },
     "golden": {
      "file": "lm/shell.bed2__golden.webp",
-     "k": 0.0008359697530977428,
-     "L": 10.001408194392809
+     "k": 0.0009615315939299762,
+     "L": 10.001408194392809,
+     "mean": 0.07150393724441528
     },
     "evening": {
      "file": "lm/shell.bed2__evening.webp",
-     "k": 4.585886472341372e-06,
-     "L": 10.001408194392809
+     "k": 6.4059358919621445e-06,
+     "L": 10.001408194392809,
+     "mean": 0.0004414886934682727
     },
     "down": {
      "file": "lm/shell.bed2__down.webp",
-     "k": 0.0008288770914077759,
-     "L": 10.001408194392809
+     "k": 0.0008519019465893507,
+     "L": 10.001408194392809,
+     "mean": 0.24917170405387878
     },
     "pendant": {
      "file": "lm/shell.bed2__pendant.webp",
-     "k": 0.0004792089166585356,
-     "L": 10.001408194392809
+     "k": 0.00047698250273242593,
+     "L": 10.001408194392809,
+     "mean": 0.02778342179954052
     },
     "led": {
      "file": "lm/shell.bed2__led.webp",
-     "k": 0.000350764486938715,
-     "L": 10.001408194392809
+     "k": 0.0004366838838905096,
+     "L": 10.001408194392809,
+     "mean": 0.006664686370640993
     }
    }
   },
@@ -225,33 +255,39 @@
    "components": {
     "day": {
      "file": "lm/shell.bed3__day.webp",
-     "k": 0.002315606689080596,
-     "L": 10.001408194392809
+     "k": 0.0023029830772429705,
+     "L": 10.001408194392809,
+     "mean": 0.15387862920761108
     },
     "golden": {
      "file": "lm/shell.bed3__golden.webp",
-     "k": 0.0009614567388780415,
-     "L": 10.001408194392809
+     "k": 0.0010587734868749976,
+     "L": 10.001408194392809,
+     "mean": 0.13034683465957642
     },
     "evening": {
      "file": "lm/shell.bed3__evening.webp",
-     "k": 6.196979666128755e-05,
-     "L": 10.001408194392809
+     "k": 6.440714787459001e-05,
+     "L": 10.001408194392809,
+     "mean": 0.0026854604948312044
     },
     "down": {
      "file": "lm/shell.bed3__down.webp",
-     "k": 0.0022465556394308805,
-     "L": 10.001408194392809
+     "k": 0.002255826024338603,
+     "L": 10.001408194392809,
+     "mean": 0.34239378571510315
     },
     "pendant": {
      "file": "lm/shell.bed3__pendant.webp",
-     "k": 0.0005306060775183141,
-     "L": 10.001408194392809
+     "k": 0.0005295523442327976,
+     "L": 10.001408194392809,
+     "mean": 0.02176041342318058
     },
     "led": {
      "file": "lm/shell.bed3__led.webp",
-     "k": 0.0003144457587040961,
-     "L": 10.001408194392809
+     "k": 0.00036142783937975764,
+     "L": 10.001408194392809,
+     "mean": 0.004993004724383354
     }
    }
   },
@@ -260,33 +296,39 @@
    "components": {
     "day": {
      "file": "lm/shell.master__day.webp",
-     "k": 0.00014012477186042815,
-     "L": 10.001408194392809
+     "k": 0.00020511471666395664,
+     "L": 10.001408194392809,
+     "mean": 0.019583437591791153
     },
     "golden": {
      "file": "lm/shell.master__golden.webp",
-     "k": 0.0005900849355384707,
-     "L": 10.001408194392809
+     "k": 0.0007673177169635892,
+     "L": 10.001408194392809,
+     "mean": 0.025487329810857773
     },
     "evening": {
      "file": "lm/shell.master__evening.webp",
-     "k": 4.283935140847461e-06,
-     "L": 10.001408194392809
+     "k": 6.086016128392657e-06,
+     "L": 10.001408194392809,
+     "mean": 0.00032402033684775233
     },
     "down": {
      "file": "lm/shell.master__down.webp",
-     "k": 0.000950573303271085,
-     "L": 10.001408194392809
+     "k": 0.0009450495708733797,
+     "L": 10.001408194392809,
+     "mean": 0.2615535855293274
     },
     "pendant": {
      "file": "lm/shell.master__pendant.webp",
-     "k": 0.0004558973596431315,
-     "L": 10.001408194392809
+     "k": 0.00045938350376673043,
+     "L": 10.001408194392809,
+     "mean": 0.05572307109832764
     },
     "led": {
      "file": "lm/shell.master__led.webp",
-     "k": 0.0009211208089254797,
-     "L": 10.001408194392809
+     "k": 0.0009530977695249021,
+     "L": 10.001408194392809,
+     "mean": 0.06793319433927536
     }
    }
   },
@@ -295,33 +337,39 @@
    "components": {
     "day": {
      "file": "lm/shell.nook__day.webp",
-     "k": 3.3167318633786635e-06,
-     "L": 10.001408194392809
+     "k": 1.7546008166391402e-05,
+     "L": 10.001408194392809,
+     "mean": 0.002733967499807477
     },
     "golden": {
      "file": "lm/shell.nook__golden.webp",
-     "k": 0.00017644574108999223,
-     "L": 10.001408194392809
+     "k": 0.00019071140559390187,
+     "L": 10.001408194392809,
+     "mean": 0.011940083466470242
     },
     "evening": {
      "file": "lm/shell.nook__evening.webp",
-     "k": 1.2608559529780905e-07,
-     "L": 10.001408194392809
+     "k": 5.796232471766416e-07,
+     "L": 10.001408194392809,
+     "mean": 4.760648880619556e-05
     },
     "down": {
      "file": "lm/shell.nook__down.webp",
-     "k": 0.0014431556919589639,
-     "L": 10.001408194392809
+     "k": 0.0014556569512933493,
+     "L": 10.001408194392809,
+     "mean": 0.31904852390289307
     },
     "pendant": {
      "file": "lm/shell.nook__pendant.webp",
-     "k": 0.0006679411162622273,
-     "L": 10.001408194392809
+     "k": 0.0006834840751253068,
+     "L": 10.001408194392809,
+     "mean": 0.2196601778268814
     },
     "led": {
      "file": "lm/shell.nook__led.webp",
-     "k": 0.0002900087274610996,
-     "L": 10.001408194392809
+     "k": 0.0002941818383987993,
+     "L": 10.001408194392809,
+     "mean": 0.09548146277666092
     }
    }
   },
@@ -330,32 +378,32 @@
    "components": {
     "day": {
      "file": "lm/furn.living__current__day.webp",
-     "k": 0.00010646778537193313,
+     "k": 0.00016714037337806076,
      "L": 10.001408194392809
     },
     "golden": {
      "file": "lm/furn.living__current__golden.webp",
-     "k": 5.8114110288443044e-05,
+     "k": 7.708559860475361e-05,
      "L": 10.001408194392809
     },
     "evening": {
      "file": "lm/furn.living__current__evening.webp",
-     "k": 3.544199387306435e-07,
+     "k": 3.3122692002507392e-06,
      "L": 10.001408194392809
     },
     "down": {
      "file": "lm/furn.living__current__down.webp",
-     "k": 0.0013670972548425198,
+     "k": 0.001353170140646398,
      "L": 10.001408194392809
     },
     "pendant": {
      "file": "lm/furn.living__current__pendant.webp",
-     "k": 0.002686969703063369,
+     "k": 0.0025566176045686007,
      "L": 10.001408194392809
     },
     "led": {
      "file": "lm/furn.living__current__led.webp",
-     "k": 1.2405483573729725e-07,
+     "k": 9.866076879916363e-07,
      "L": 10.001408194392809
     }
    }
@@ -365,32 +413,32 @@
    "components": {
     "day": {
      "file": "lm/furn.tv__current__day.webp",
-     "k": 6.327450137177948e-07,
+     "k": 3.1065967050381005e-05,
      "L": 10.001408194392809
     },
     "golden": {
      "file": "lm/furn.tv__current__golden.webp",
-     "k": 0.00031747459433972836,
+     "k": 0.0003471215022727847,
      "L": 10.001408194392809
     },
     "evening": {
      "file": "lm/furn.tv__current__evening.webp",
-     "k": 4.245918461265319e-08,
+     "k": 1.132667080128158e-06,
      "L": 10.001408194392809
     },
     "down": {
      "file": "lm/furn.tv__current__down.webp",
-     "k": 0.0009992230916395783,
+     "k": 0.0010054002050310373,
      "L": 10.001408194392809
     },
     "pendant": {
      "file": "lm/furn.tv__current__pendant.webp",
-     "k": 0.00015708152204751968,
+     "k": 0.00016076024621725082,
      "L": 10.001408194392809
     },
     "led": {
      "file": "lm/furn.tv__current__led.webp",
-     "k": 1.1638767318800092e-06,
+     "k": 1.2678949588007526e-06,
      "L": 10.001408194392809
     }
    }
@@ -400,32 +448,32 @@
    "components": {
     "day": {
      "file": "lm/furn.kitchen__current__day.webp",
-     "k": 9.500750820734538e-06,
+     "k": 3.9345442928606644e-05,
      "L": 10.001408194392809
     },
     "golden": {
      "file": "lm/furn.kitchen__current__golden.webp",
-     "k": 0.00015055725816637278,
+     "k": 0.00017165104509331286,
      "L": 10.001408194392809
     },
     "evening": {
      "file": "lm/furn.kitchen__current__evening.webp",
-     "k": 2.76928943776511e-07,
+     "k": 1.3744173656959902e-06,
      "L": 10.001408194392809
     },
     "down": {
      "file": "lm/furn.kitchen__current__down.webp",
-     "k": 0.0012516208225861192,
+     "k": 0.0012610155390575528,
      "L": 10.001408194392809
     },
     "pendant": {
      "file": "lm/furn.kitchen__current__pendant.webp",
-     "k": 2.4007529646041803e-05,
+     "k": 2.358993879170157e-05,
      "L": 10.001408194392809
     },
     "led": {
      "file": "lm/furn.kitchen__current__led.webp",
-     "k": 4.4406277766029234e-07,
+     "k": 5.86190253670793e-07,
      "L": 10.001408194392809
     }
    }
@@ -435,32 +483,32 @@
    "components": {
     "day": {
      "file": "lm/furn.out__day.webp",
-     "k": 0.0017617623088881373,
+     "k": 0.0020513928029686213,
      "L": 10.001408194392809
     },
     "golden": {
      "file": "lm/furn.out__golden.webp",
-     "k": 0.0008827486890368164,
+     "k": 0.0010271983919665217,
      "L": 10.001408194392809
     },
     "evening": {
      "file": "lm/furn.out__evening.webp",
-     "k": 5.0787133659468964e-05,
+     "k": 6.240370566956699e-05,
      "L": 10.001408194392809
     },
     "down": {
      "file": "lm/furn.out__down.webp",
-     "k": 0.0006876918487250805,
+     "k": 0.0008103405125439167,
      "L": 10.001408194392809
     },
     "pendant": {
      "file": "lm/furn.out__pendant.webp",
-     "k": 3.3364834962412715e-05,
+     "k": 6.3144470914267e-05,
      "L": 10.001408194392809
     },
     "led": {
      "file": "lm/furn.out__led.webp",
-     "k": 1.092546426662011e-05,
+     "k": 1.653085564612411e-05,
      "L": 10.001408194392809
     }
    }
@@ -470,32 +518,32 @@
    "components": {
     "day": {
      "file": "lm/fix.l0__day.webp",
-     "k": 1.6431126823590603e-06,
+     "k": 1.9677923773997463e-05,
      "L": 10.001408194392809
     },
     "golden": {
      "file": "lm/fix.l0__golden.webp",
-     "k": 1.6708270777598955e-05,
+     "k": 1.9981885998276994e-05,
      "L": 10.001408194392809
     },
     "evening": {
      "file": "lm/fix.l0__evening.webp",
-     "k": 7.096983978271965e-08,
+     "k": 6.40614416624885e-07,
      "L": 10.001408194392809
     },
     "down": {
      "file": "lm/fix.l0__down.webp",
-     "k": 0.0023048738949000835,
+     "k": 0.002288480056449771,
      "L": 10.001408194392809
     },
     "pendant": {
      "file": "lm/fix.l0__pendant.webp",
-     "k": 0.0009722344693727791,
+     "k": 0.0009582770289853215,
      "L": 10.001408194392809
     },
     "led": {
      "file": "lm/fix.l0__led.webp",
-     "k": 3.617803088218352e-07,
+     "k": 3.20863847491637e-07,
      "L": 10.001408194392809
     }
    }
@@ -505,32 +553,32 @@
    "components": {
     "day": {
      "file": "lm/ground__day.webp",
-     "k": 0.0029358305037021637,
+     "k": 0.0027607835363596678,
      "L": 10.001408194392809
     },
     "golden": {
      "file": "lm/ground__golden.webp",
-     "k": 0.0010805247584357858,
+     "k": 0.0010733057279139757,
      "L": 10.001408194392809
     },
     "evening": {
      "file": "lm/ground__evening.webp",
-     "k": 8.398740465054289e-05,
+     "k": 7.980466034496203e-05,
      "L": 10.001408194392809
     },
     "down": {
      "file": "lm/ground__down.webp",
-     "k": 3.017080643985537e-06,
+     "k": 4.57248097518459e-06,
      "L": 10.001408194392809
     },
     "pendant": {
      "file": "lm/ground__pendant.webp",
-     "k": 1.396497406602748e-08,
+     "k": 1.2845363528413145e-07,
      "L": 10.001408194392809
     },
     "led": {
      "file": "lm/ground__led.webp",
-     "k": 1.1189960069657445e-08,
+     "k": 1.2012050376597472e-07,
      "L": 10.001408194392809
     }
    }
@@ -540,32 +588,32 @@
    "components": {
     "day": {
      "file": "lm/site__day.webp",
-     "k": 0.002406477928161621,
+     "k": 0.0024906289763748646,
      "L": 10.001408194392809
     },
     "golden": {
      "file": "lm/site__golden.webp",
-     "k": 0.0010399321326985955,
+     "k": 0.001108583528548479,
      "L": 10.001408194392809
     },
     "evening": {
      "file": "lm/site__evening.webp",
-     "k": 6.797475361963734e-05,
+     "k": 7.085904508130625e-05,
      "L": 10.001408194392809
     },
     "down": {
      "file": "lm/site__down.webp",
-     "k": 0.00012795171642210335,
+     "k": 0.00016056410095188767,
      "L": 10.001408194392809
     },
     "pendant": {
      "file": "lm/site__pendant.webp",
-     "k": 7.0648188739141915e-06,
+     "k": 1.812147456803359e-05,
      "L": 10.001408194392809
     },
     "led": {
      "file": "lm/site__led.webp",
-     "k": 4.544349849311402e-06,
+     "k": 1.26025261124596e-05,
      "L": 10.001408194392809
     }
    }
@@ -575,33 +623,39 @@
    "components": {
     "day": {
      "file": "lm/shell.l1__day.webp",
-     "k": 0.0008828773279674351,
-     "L": 10.001408194392809
+     "k": 0.0012159943580627441,
+     "L": 10.001408194392809,
+     "mean": 0.040006306022405624
     },
     "golden": {
      "file": "lm/shell.l1__golden.webp",
-     "k": 0.0008178370189853013,
-     "L": 10.001408194392809
+     "k": 0.0009547328809276223,
+     "L": 10.001408194392809,
+     "mean": 0.05262105166912079
     },
     "evening": {
      "file": "lm/shell.l1__evening.webp",
-     "k": 2.3200796931632794e-05,
-     "L": 10.001408194392809
+     "k": 3.0193541533662938e-05,
+     "L": 10.001408194392809,
+     "mean": 0.000672865950036794
     },
     "down": {
      "file": "lm/shell.l1__down.webp",
-     "k": 0.0019987497944384813,
-     "L": 10.001408194392809
+     "k": 0.0019812153186649084,
+     "L": 10.001408194392809,
+     "mean": 0.4075985848903656
     },
     "pendant": {
      "file": "lm/shell.l1__pendant.webp",
-     "k": 0.00025301799178123474,
-     "L": 10.001408194392809
+     "k": 0.00029981511761434376,
+     "L": 10.001408194392809,
+     "mean": 0.018677569925785065
     },
     "led": {
      "file": "lm/shell.l1__led.webp",
-     "k": 0.0015038350829854608,
-     "L": 10.001408194392809
+     "k": 0.001502931583672762,
+     "L": 10.001408194392809,
+     "mean": 0.16859114170074463
     }
    }
   },
@@ -610,32 +664,32 @@
    "components": {
     "day": {
      "file": "lm/furn.l1__day.webp",
-     "k": 0.00030509705538861454,
+     "k": 0.00042821335955522954,
      "L": 10.001408194392809
     },
     "golden": {
      "file": "lm/furn.l1__golden.webp",
-     "k": 0.0006430540815927088,
+     "k": 0.0007439213804900646,
      "L": 10.001408194392809
     },
     "evening": {
      "file": "lm/furn.l1__evening.webp",
-     "k": 1.861956206994364e-06,
+     "k": 5.9021513152401894e-06,
      "L": 10.001408194392809
     },
     "down": {
      "file": "lm/furn.l1__down.webp",
-     "k": 0.001724359579384327,
+     "k": 0.0018553646514192224,
      "L": 10.001408194392809
     },
     "pendant": {
      "file": "lm/furn.l1__pendant.webp",
-     "k": 1.7501517504570074e-05,
+     "k": 1.7166375982924365e-05,
      "L": 10.001408194392809
     },
     "led": {
      "file": "lm/furn.l1__led.webp",
-     "k": 0.0012732823379337788,
+     "k": 0.001328156446106732,
      "L": 10.001408194392809
     }
    }
@@ -645,32 +699,32 @@
    "components": {
     "day": {
      "file": "lm/furn.master__current__day.webp",
-     "k": 1.02115300251171e-05,
+     "k": 8.03379007265903e-05,
      "L": 10.001408194392809
     },
     "golden": {
      "file": "lm/furn.master__current__golden.webp",
-     "k": 0.00017439364455640316,
+     "k": 0.0017043098341673613,
      "L": 10.001408194392809
     },
     "evening": {
      "file": "lm/furn.master__current__evening.webp",
-     "k": 3.681485623019398e-07,
+     "k": 2.7115913781017298e-06,
      "L": 10.001408194392809
     },
     "down": {
      "file": "lm/furn.master__current__down.webp",
-     "k": 0.0007398017914965749,
+     "k": 0.0007675253436900675,
      "L": 10.001408194392809
     },
     "pendant": {
      "file": "lm/furn.master__current__pendant.webp",
-     "k": 0.00028603337705135345,
+     "k": 0.000281150103546679,
      "L": 10.001408194392809
     },
     "led": {
      "file": "lm/furn.master__current__led.webp",
-     "k": 2.873169069061987e-05,
+     "k": 3.0078164854785427e-05,
      "L": 10.001408194392809
     }
    }
@@ -680,32 +734,32 @@
    "components": {
     "day": {
      "file": "lm/furn.nook__current__day.webp",
-     "k": 3.6483274925558362e-06,
+     "k": 1.1976660971413366e-05,
      "L": 10.001408194392809
     },
     "golden": {
      "file": "lm/furn.nook__current__golden.webp",
-     "k": 0.0004067961417604238,
+     "k": 0.00041757262079045177,
      "L": 10.001408194392809
     },
     "evening": {
      "file": "lm/furn.nook__current__evening.webp",
-     "k": 1.1606221761439883e-07,
+     "k": 3.6253996427149104e-07,
      "L": 10.001408194392809
     },
     "down": {
      "file": "lm/furn.nook__current__down.webp",
-     "k": 0.0006107688532210886,
+     "k": 0.0006300043896771967,
      "L": 10.001408194392809
     },
     "pendant": {
      "file": "lm/furn.nook__current__pendant.webp",
-     "k": 0.0010387616930529475,
+     "k": 0.0010542324744164944,
      "L": 10.001408194392809
     },
     "led": {
      "file": "lm/furn.nook__current__led.webp",
-     "k": 0.00044040995999239385,
+     "k": 0.00044316184357739985,
      "L": 10.001408194392809
     }
    }
@@ -715,32 +769,32 @@
    "components": {
     "day": {
      "file": "lm/furn.bed2__current__day.webp",
-     "k": 1.8717646526056342e-06,
+     "k": 0.00012332860205788165,
      "L": 10.001408194392809
     },
     "golden": {
      "file": "lm/furn.bed2__current__golden.webp",
-     "k": 0.004466319922357798,
+     "k": 0.004519103094935417,
      "L": 10.001408194392809
     },
     "evening": {
      "file": "lm/furn.bed2__current__evening.webp",
-     "k": 1.1974817937243643e-07,
+     "k": 4.156690010859165e-06,
      "L": 10.001408194392809
     },
     "down": {
      "file": "lm/furn.bed2__current__down.webp",
-     "k": 0.0006482256576418877,
+     "k": 0.00068278843536973,
      "L": 10.001408194392809
     },
     "pendant": {
      "file": "lm/furn.bed2__current__pendant.webp",
-     "k": 0.000288104813080281,
+     "k": 0.0002848038566298783,
      "L": 10.001408194392809
     },
     "led": {
      "file": "lm/furn.bed2__current__led.webp",
-     "k": 1.3445580862025963e-06,
+     "k": 2.321603005839279e-06,
      "L": 10.001408194392809
     }
    }
@@ -750,32 +804,32 @@
    "components": {
     "day": {
      "file": "lm/furn.bed3__current__day.webp",
-     "k": 4.486118268687278e-05,
+     "k": 0.0002178044233005494,
      "L": 10.001408194392809
     },
     "golden": {
      "file": "lm/furn.bed3__current__golden.webp",
-     "k": 0.0032325617503374815,
+     "k": 0.0033473935909569263,
      "L": 10.001408194392809
     },
     "evening": {
      "file": "lm/furn.bed3__current__evening.webp",
-     "k": 8.751696327635727e-07,
+     "k": 7.730076504230965e-06,
      "L": 10.001408194392809
     },
     "down": {
      "file": "lm/furn.bed3__current__down.webp",
-     "k": 0.0009222833323292434,
+     "k": 0.000932003022171557,
      "L": 10.001408194392809
     },
     "pendant": {
      "file": "lm/furn.bed3__current__pendant.webp",
-     "k": 0.0003230407601222396,
+     "k": 0.000342430779710412,
      "L": 10.001408194392809
     },
     "led": {
      "file": "lm/furn.bed3__current__led.webp",
-     "k": 1.1826776926682214e-06,
+     "k": 1.417843463968893e-06,
      "L": 10.001408194392809
     }
    }
@@ -785,32 +839,32 @@
    "components": {
     "day": {
      "file": "lm/fix.l1__day.webp",
-     "k": 4.861911656917073e-05,
+     "k": 0.00033731176517903805,
      "L": 10.001408194392809
     },
     "golden": {
      "file": "lm/fix.l1__golden.webp",
-     "k": 0.0007755410042591393,
+     "k": 0.0008955865050666034,
      "L": 10.001408194392809
     },
     "evening": {
      "file": "lm/fix.l1__evening.webp",
-     "k": 1.2805688811567961e-06,
+     "k": 9.638260962674394e-06,
      "L": 10.001408194392809
     },
     "down": {
      "file": "lm/fix.l1__down.webp",
-     "k": 0.0010238962713629007,
+     "k": 0.0012331828474998474,
      "L": 10.001408194392809
     },
     "pendant": {
      "file": "lm/fix.l1__pendant.webp",
-     "k": 0.0020868745632469654,
+     "k": 0.002095395466312766,
      "L": 10.001408194392809
     },
     "led": {
      "file": "lm/fix.l1__led.webp",
-     "k": 0.011670487001538277,
+     "k": 0.011740060523152351,
      "L": 10.001408194392809
     }
    }
@@ -820,33 +874,39 @@
    "components": {
     "day": {
      "file": "lm/shell.living@B__day.webp",
-     "k": 7.25001300452277e-05,
-     "L": 10.001408194392809
+     "k": 0.00011354916932759807,
+     "L": 10.001408194392809,
+     "mean": 0.01000802032649517
     },
     "golden": {
      "file": "lm/shell.living@B__golden.webp",
-     "k": 9.3871756689623e-05,
-     "L": 10.001408194392809
+     "k": 0.00010713351366575807,
+     "L": 10.001408194392809,
+     "mean": 0.009783820249140263
     },
     "evening": {
      "file": "lm/shell.living@B__evening.webp",
-     "k": 1.0556821052887244e-06,
-     "L": 10.001408194392809
+     "k": 3.2875043416424887e-06,
+     "L": 10.001408194392809,
+     "mean": 0.00017380970530211926
     },
     "down": {
      "file": "lm/shell.living@B__down.webp",
-     "k": 0.0017722062766551971,
-     "L": 10.001408194392809
+     "k": 0.001720902626402676,
+     "L": 10.001408194392809,
+     "mean": 0.2913857698440552
     },
     "pendant": {
      "file": "lm/shell.living@B__pendant.webp",
-     "k": 0.001814355025999248,
-     "L": 10.001408194392809
+     "k": 0.0018051769584417343,
+     "L": 10.001408194392809,
+     "mean": 0.16314725577831268
     },
     "led": {
      "file": "lm/shell.living@B__led.webp",
-     "k": 6.203973316587508e-05,
-     "L": 10.001408194392809
+     "k": 7.44518983992748e-05,
+     "L": 10.001408194392809,
+     "mean": 0.0020141559652984142
     }
    }
   },
@@ -855,32 +915,32 @@
    "components": {
     "day": {
      "file": "lm/furn.living__B__day.webp",
-     "k": 0.00012469598732423037,
+     "k": 0.00019426707876846194,
      "L": 10.001408194392809
     },
     "golden": {
      "file": "lm/furn.living__B__golden.webp",
-     "k": 5.5331765906885266e-05,
+     "k": 9.321256948169321e-05,
      "L": 10.001408194392809
     },
     "evening": {
      "file": "lm/furn.living__B__evening.webp",
-     "k": 3.830069204013853e-07,
+     "k": 4.42887994722696e-06,
      "L": 10.001408194392809
     },
     "down": {
      "file": "lm/furn.living__B__down.webp",
-     "k": 0.0013761025620624423,
+     "k": 0.0013744868338108063,
      "L": 10.001408194392809
     },
     "pendant": {
      "file": "lm/furn.living__B__pendant.webp",
-     "k": 0.002803276991471648,
+     "k": 0.002760122064501047,
      "L": 10.001408194392809
     },
     "led": {
      "file": "lm/furn.living__B__led.webp",
-     "k": 8.201474344105009e-08,
+     "k": 1.0168687367695384e-06,
      "L": 10.001408194392809
     }
    }
@@ -3472,8 +3532,15 @@
     "file": "finishes/floor_herringbone.webp"
    },
    {
+    "id": "lightstone",
+    "name": "Light stone tiles",
+    "polyhaven": "marble_01",
+    "size_m": 3.0,
+    "file": "finishes/floor_lightstone.webp"
+   },
+   {
     "id": "stone",
-    "name": "Large stone tiles",
+    "name": "Large stone tiles (grey)",
     "polyhaven": "floor_tiles_06",
     "size_m": 3.0,
     "file": "finishes/floor_stone.webp"
@@ -3665,12 +3732,12 @@
   "led"
  ],
  "veg_scale": {
-  "day": 1.586942195892334,
-  "golden": 0.6397843956947327,
-  "evening": 0.0433817133307457,
-  "down": 0.3042586147785187,
-  "pendant": 0.03518863394856453,
-  "led": 0.0008921991102397442
+  "day": 1.623534917831421,
+  "golden": 0.6685041189193726,
+  "evening": 0.04403194040060043,
+  "down": 0.33700689673423767,
+  "pendant": 0.04473006725311279,
+  "led": 0.006935326848179102
  },
  "veg_attrs": [
   "LM_day",
@@ -3685,113 +3752,113 @@
   "leafy_grass_material_HY_Garden": "hue/saturation baked into the image"
  },
  "materials": {
-  "HY_Linen_White": "opaque",
-  "HY_Ceiling_Plaster@storage": "opaque",
-  "HY_Wall@mbath": "opaque",
-  "HY_Glass_Thin": "glass",
-  "oak_wood_planks_material_HY_Floor_Interior": "opaque",
-  "HY_Wall@maid": "opaque",
-  "HY_Fabric_Outdoor": "opaque",
-  "HY_Metal": "opaque",
-  "oak_wood_planks_material_HY_Floor_Interior@bath2": "opaque",
-  "oak_wood_planks_material_HY_Door_DOOR_MAIN": "opaque",
-  "HY_Curtain_Sheer": "sheer",
-  "HY_Wall@hall1": "opaque",
-  "HY_Metal_Black": "opaque",
-  "oak_wood_planks_material_HY_Floor_Interior@closet": "opaque",
-  "HY_Ceiling_Plaster@laundry": "opaque",
-  "HY_Ceiling_Plaster@living": "opaque",
-  "oak_wood_planks_material_HY_Floor_Interior@master": "opaque",
-  "HY_Wall@stairs": "opaque",
-  "oak_wood_planks_material_HY_Floor_Interior@lobby": "opaque",
-  "coffee_table_round_01": "opaque",
-  "oak_wood_planks_material_HY_Floor_Interior@tv": "opaque",
-  "HY_Ceiling_Plaster@tv": "opaque",
-  "HY_Rug_Jute": "opaque",
-  "oak_wood_planks_material_HY_Floor_Interior@bed2": "opaque",
-  "HY_Mirror": "mirror",
-  "oak_wood_planks_material_HY_Floor_Interior@living": "opaque",
-  "HY_Wall@bath2": "opaque",
-  "HY_Teak": "opaque",
-  "potted_plant_01_pot": "plant",
-  "HY_Ceiling_Plaster@master": "opaque",
-  "HY_Oak_Light": "opaque",
-  "othonna_cerarioides": "plant",
-  "HY_Wall@exterior": "opaque",
-  "HY_Ceiling_Plaster@maidbath": "opaque",
-  "HY_Wall@closet": "opaque",
-  "HY_Ceiling_Plaster@bath3": "opaque",
-  "dining_chair_02": "opaque",
-  "oak_wood_planks_material_HY_Floor_Interior@exterior": "opaque",
-  "HY_Wall@storage": "opaque",
-  "HY_Painting_Apiano": "opaque",
-  "potted_plant_02_leaves": "plant",
-  "HY_Wall@toilet": "opaque",
-  "HY_Wall@entrance": "opaque",
-  "HY_Rug_Beige": "opaque",
-  "oak_wood_planks_material_HY_Floor_Interior@storage": "opaque",
-  "HY_Soil": "opaque",
-  "oak_wood_planks_material_HY_Door_DOOR_WALKWAY": "opaque",
-  "gravel_floor_material_HY_Gravel": "opaque",
-  "HY_Rug_BlueCarpet": "opaque",
-  "HY_Ceiling_Plaster@bed2": "opaque",
-  "HY_Steel": "opaque",
-  "HY_Rug_Grey": "opaque",
-  "HY_Ceiling_Plaster@entrance": "opaque",
-  "searsia_lucida_leaves": "plant",
-  "oak_wood_planks_material_HY_Floor_Interior@laundry": "opaque",
-  "oak_wood_planks_material_HY_Floor_Interior@nook": "opaque",
-  "HY_Stone_White": "opaque",
-  "oak_wood_planks_material_HY_Floor_Interior@entrance": "opaque",
-  "HY_Ceiling_Plaster@maid": "opaque",
-  "HY_Wall@tv": "opaque",
-  "oak_wood_planks_material_HY_Floor_Interior@stairs": "opaque",
-  "HY_Wall": "opaque",
-  "oak_wood_planks_material_HY_Sleepers": "opaque",
-  "HY_Wall@bath3": "opaque",
-  "HY_Glass": "glass",
-  "HY_Wall@maidbath": "opaque",
-  "HY_Wall@bed3": "opaque",
-  "dark_wood_material_HY_Terrace_Slats": "opaque",
-  "HY_Wall@nook": "opaque",
-  "HY_Wall@kitchen": "opaque",
-  "HY_Ceiling_Plaster@kitchen": "opaque",
-  "othonna_cerarioides_leaves": "plant",
-  "HY_Wall@lobby": "opaque",
-  "HY_Ceiling_Plaster@exterior": "opaque",
-  "HY_Wall@master": "opaque",
-  "HY_Aluminium": "opaque",
-  "HY_Ceiling_Plaster@stairs": "opaque",
-  "HY_Wall@living": "opaque",
-  "HY_Wall@bed2": "opaque",
-  "HY_Globe_Opal": "emit",
-  "oak_wood_planks_material_HY_Door_DOOR_TOILET": "opaque",
-  "potted_plant_01_leaves": "plant",
-  "grass_ground_material_HY_Ground": "opaque",
-  "HY_Ceiling_Plaster": "opaque",
-  "HY_Ceiling_Plaster@bed3": "opaque",
-  "HY_Fabric_Sage": "opaque",
-  "leafy_grass_material_HY_Garden": "opaque",
-  "HY_Lacquer_White": "opaque",
-  "HY_Wall@laundry": "opaque",
-  "potted_plant_02_pot": "plant",
-  "HY_Fabric_Taupe": "opaque",
-  "HY_Downlight": "emit",
-  "oak_wood_planks_material_HY_Floor_Interior@kitchen": "opaque",
-  "HY_LED_Strip": "emit",
-  "oak_wood_planks_material_HY_Floor_Interior@toilet": "opaque",
-  "oak_wood_planks_material_HY_Floor_Interior@maid": "opaque",
-  "pachira_aquatica_01_bark": "plant",
-  "HY_Fabric_White": "opaque",
-  "HY_Ceiling_Plaster@bath2": "opaque",
-  "HY_Rug_Light": "opaque",
-  "searsia_lucida": "plant",
   "HY_Ceiling_Plaster@closet": "opaque",
+  "searsia_lucida": "plant",
+  "HY_Wall@laundry": "opaque",
+  "HY_Skirting": "opaque",
   "HY_TerraceTile": "opaque",
   "pachira_aquatica_01_leaves": "plant",
-  "HY_Skirting": "opaque",
+  "HY_Ceiling_Plaster@entrance": "opaque",
+  "HY_Fabric_Grey": "opaque",
+  "HY_Wall@hall1": "opaque",
+  "HY_Linen_White": "opaque",
+  "HY_Wall@closet": "opaque",
+  "HY_Wall@bath2": "opaque",
+  "HY_Glass_Thin": "glass",
   "HY_Ceramic": "opaque",
-  "HY_Fabric_Grey": "opaque"
+  "HY_Ceiling_Plaster@living": "opaque",
+  "HY_Wall@nook": "opaque",
+  "HY_Fabric_Outdoor": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior": "opaque",
+  "HY_Metal": "opaque",
+  "HY_Curtain_Sheer": "sheer",
+  "oak_wood_planks_material_HY_Door_DOOR_MAIN": "opaque",
+  "HY_Metal_Black": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@maid": "opaque",
+  "HY_Wall@maid": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@nook": "opaque",
+  "HY_Ceiling_Plaster@bath2": "opaque",
+  "HY_Mirror": "mirror",
+  "HY_Rug_Jute": "opaque",
+  "coffee_table_round_01": "opaque",
+  "HY_Wall@kitchen": "opaque",
+  "HY_Wall@mbath": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@laundry": "opaque",
+  "HY_Oak_Light": "opaque",
+  "HY_Wall@tv": "opaque",
+  "HY_Ceiling_Plaster@bath3": "opaque",
+  "HY_Ceiling_Plaster@bed3": "opaque",
+  "HY_Ceiling_Plaster@maidbath": "opaque",
+  "HY_Teak": "opaque",
+  "othonna_cerarioides": "plant",
+  "HY_Wall@master": "opaque",
+  "potted_plant_01_pot": "plant",
+  "oak_wood_planks_material_HY_Floor_Interior@bed2": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@toilet": "opaque",
+  "HY_Painting_Apiano": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@master": "opaque",
+  "HY_Wall@stairs": "opaque",
+  "dining_chair_02": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@entrance": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@kitchen": "opaque",
+  "potted_plant_02_leaves": "plant",
+  "HY_Rug_Beige": "opaque",
+  "HY_Wall@storage": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@stairs": "opaque",
+  "oak_wood_planks_material_HY_Door_DOOR_WALKWAY": "opaque",
+  "HY_Rug_BlueCarpet": "opaque",
+  "gravel_floor_material_HY_Gravel": "opaque",
+  "HY_Ceiling_Plaster@tv": "opaque",
+  "HY_Soil": "opaque",
+  "HY_Rug_Grey": "opaque",
+  "HY_Ceiling_Plaster@stairs": "opaque",
+  "HY_Steel": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@storage": "opaque",
+  "searsia_lucida_leaves": "plant",
+  "HY_Wall@bed3": "opaque",
+  "HY_Wall@bed2": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@living": "opaque",
+  "HY_Wall@bath3": "opaque",
+  "HY_Ceiling_Plaster@master": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@exterior": "opaque",
+  "HY_Stone_White": "opaque",
+  "HY_Ceiling_Plaster@exterior": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@closet": "opaque",
+  "HY_Wall": "opaque",
+  "oak_wood_planks_material_HY_Floor_Interior@lobby": "opaque",
+  "HY_Glass": "glass",
+  "oak_wood_planks_material_HY_Floor_Interior@tv": "opaque",
+  "oak_wood_planks_material_HY_Sleepers": "opaque",
+  "HY_Wall@living": "opaque",
+  "dark_wood_material_HY_Terrace_Slats": "opaque",
+  "HY_Wall@exterior": "opaque",
+  "HY_Wall@lobby": "opaque",
+  "HY_Ceiling_Plaster@kitchen": "opaque",
+  "HY_Ceiling_Plaster@laundry": "opaque",
+  "othonna_cerarioides_leaves": "plant",
+  "HY_Wall@maidbath": "opaque",
+  "HY_Globe_Opal": "emit",
+  "HY_Wall@entrance": "opaque",
+  "HY_Aluminium": "opaque",
+  "oak_wood_planks_material_HY_Door_DOOR_TOILET": "opaque",
+  "HY_Ceiling_Plaster@maid": "opaque",
+  "grass_ground_material_HY_Ground": "opaque",
+  "HY_Ceiling_Plaster@storage": "opaque",
+  "potted_plant_01_leaves": "plant",
+  "HY_Fabric_Sage": "opaque",
+  "HY_Wall@toilet": "opaque",
+  "HY_Lacquer_White": "opaque",
+  "HY_Ceiling_Plaster": "opaque",
+  "leafy_grass_material_HY_Garden": "opaque",
+  "HY_Fabric_Taupe": "opaque",
+  "HY_Downlight": "emit",
+  "potted_plant_02_pot": "plant",
+  "HY_LED_Strip": "emit",
+  "HY_Fabric_White": "opaque",
+  "HY_Rug_Light": "opaque",
+  "pachira_aquatica_01_bark": "plant",
+  "oak_wood_planks_material_HY_Floor_Interior@bath2": "opaque",
+  "HY_Ceiling_Plaster@bed2": "opaque"
  },
  "walkable": [
   "HYF_Rug_B",

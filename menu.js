@@ -10,6 +10,7 @@ export class Menu {
     this.roomAt = roomAt;               // () -> room id under the viewer, or null
     this.room = null;                   // the room the rows refer to
     this.pinned = false;                // true once the room was chosen by hand
+    this.allRooms = false;              // walls and floor choices go to every room
     this.A = null;                      // saved configuration for A/B
     this.showingA = false;
     this.listeners = [];
@@ -34,9 +35,15 @@ export class Menu {
     const cfg = this.conf.cfg, room = this.room, R = [];
     R.push({ kind: 'title', label: room ? this.roomName(room) : 'Outside', sub: this.pinned ? 'chosen' : 'where you stand' });
     if (room) {
-      for (const [slot, label] of [['f', 'Furniture'], ['walls', 'Walls'], ['floor', 'Floor']]) {
-        const opts = this.options(slot, room);
-        if (opts.length > 1) R.push({ kind: 'choice', slot, label, room, opts, value: cfg.r[room][slot] });
+      const opts = this.options('f', room);
+      if (opts.length > 1) R.push({ kind: 'choice', slot: 'f', label: 'Furniture', room, opts, value: cfg.r[room].f });
+    }
+    R.push({ kind: 'toggle', id: '_all', label: 'Walls & floor: all rooms', value: this.allRooms });
+    const fin = room || (this.allRooms && Object.keys(cfg.r)[0]);
+    if (fin) {
+      for (const [slot, label] of [['walls', 'Walls'], ['floor', 'Floor']]) {
+        R.push({ kind: 'choice', slot, label: this.allRooms ? `${label} (all rooms)` : label, room: fin,
+          opts: this.man.finishes[slot], value: cfg.r[fin][slot] });
       }
     }
     R.push({ kind: 'choice', slot: 'd', label: 'Daylight', opts: this.man.daylight, value: cfg.d });
@@ -61,10 +68,18 @@ export class Menu {
   }
 
   pick(row, id) {
-    this.change((c) => { if (row.room) c.r[row.room][row.slot] = id; else c[row.slot] = id; });
+    const all = this.allRooms && (row.slot === 'walls' || row.slot === 'floor');
+    this.change((c) => {
+      if (all) for (const r of Object.values(c.r)) r[row.slot] = id;
+      else if (row.room) c.r[row.room][row.slot] = id;
+      else c[row.slot] = id;
+    });
   }
 
-  toggle(row) { this.change((c) => { c.l[row.id] = c.l[row.id] ? 0 : 1; }); }
+  toggle(row) {
+    if (row.id === '_all') { this.allRooms = !this.allRooms; this.refresh(); return; }
+    this.change((c) => { c.l[row.id] = c.l[row.id] ? 0 : 1; });
+  }
 
   saveA() { this.A = this.conf.clone(); this.showingA = false; this.refresh(); }
 
@@ -107,13 +122,6 @@ export class Menu {
           sel.onchange = () => this.pick(row, sel.value);
           line.innerHTML = `<span>${row.label}</span>`;
           line.appendChild(sel);
-          if (row.slot === 'walls' || row.slot === 'floor') {
-            const all = document.createElement('button');
-            all.textContent = 'all rooms';
-            all.title = 'Use this finish in every room';
-            all.onclick = () => this.change((c) => { for (const r of Object.values(c.r)) r[row.slot] = row.value; });
-            line.appendChild(all);
-          }
         } else if (row.kind === 'toggle') {
           line.innerHTML = `<label><input type="checkbox" ${row.value ? 'checked' : ''}> ${row.label}</label>`;
           line.querySelector('input').onchange = () => this.toggle(row);
