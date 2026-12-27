@@ -35,7 +35,7 @@ document.body.appendChild(VRButton.createButton(renderer));
 const scene = new THREE.Scene();
 const rig = new THREE.Group();
 scene.add(rig);
-const camera = new THREE.PerspectiveCamera(70, innerWidth / innerHeight, 0.03, 1500);
+const camera = new THREE.PerspectiveCamera(70, innerWidth / innerHeight, 0.05, 1500);
 camera.rotation.order = 'YXZ';
 camera.position.set(0, 1.6, 0);
 rig.add(camera);
